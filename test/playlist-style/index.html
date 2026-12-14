@@ -9,7 +9,10 @@
 <!-- Google Adsense 코드 --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6532882266109488" crossorigin="anonymous"></script><meta name="google-adsense-account" content="ca-pub-6532882266109488">
 <!-- Google Analytics 코드 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-83W9F71F10"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-83W9F71F10');</script><meta property="og:image" content="https://survivaloffice.com/test/playlist-style/cover.webp"><meta property="og:image:alt" content="헤드폰과 레코드 주위에 출근길, 노트, 합주실, 작은 라이브 공연장이 펼쳐지는 일러스트"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="800"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="style.css">
 <script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.4/kakao.min.js" integrity="sha384-BGX7Wb16GmRFagri4bLJV2DgipVZaU2AI812GZtHtHzzDQJnfHasDXN5houxv45w" crossorigin="anonymous"></script>
-<script type="module" src="quiz.mjs"></script>
+<script type="module" src="quiz.mjs?discovery=1"></script>
+<link rel="icon" type="image/png" href="/site-icon.png">
+<link rel="stylesheet" href="/test/discovery.css">
+<script defer src="/test/discovery.js"></script>
 </head><body>
 <nav aria-label="사이트 메뉴"><a href="/">서바이벌 오피스</a><a href="/test/" aria-current="true">테스트</a><a href="/rest/">미니게임</a></nav>
 <main>
@@ -18,8 +21,10 @@
 <img class="cover" src="cover.webp" width="1200" height="800" fetchpriority="high" alt="헤드폰과 레코드 주위에 출근길, 노트, 합주실, 작은 라이브 공연장이 펼쳐지는 일러스트">
 <div class="content">
 <h1>플레이리스트 <em>취향 테스트</em></h1>
+<p class="so-first">헤드폰을 끼고 첫 곡을 고른다. 무엇부터 재생할까?</p>
 <button id="begin" class="primary">내 음악 취향 알아보기 <span aria-hidden="true">↗</span></button>
 <small>8문항 · 약 1분 · 4가지 음악 취향</small></div>
+<details class="so-preview"><summary>결과 유형 4개 미리 보기</summary><ul><li><strong>걸음을 바꾸는 리듬파</strong><p>들으려고 고른 곡이 어느새 걷는 속도까지 바꿔요. 앞부분 몇 초만 들어도 오늘 이 노래와 잘 맞겠다는 걸 알 때가 있어요. 출근길이 유난히 길게 느껴지는 날에도 박자가 한 번 잡히면 몸이 먼저 따라가요.</p></li><li><strong>한 문장을 돌려 듣는 가사파</strong><p>같은 노래도 누구와 헤어진 날에 듣는지, 평범한 퇴근길에 듣는지에 따라 다르게 들려요. 멜로디가 끝난 뒤에도 말 한 줄이 남아서 며칠 동안 생각날 때가 있어요.</p></li><li><strong>베이스가 먼저 들리는 소리파</strong><p>어제 들은 곡이라도 오늘은 건반이, 내일은 뒤에서 따라오는 베이스가 새로 들려요. 영상 없이도 악기들이 어떻게 자리를 나눠 쓰는지 느껴지는 공연에서 유난히 집중해요.</p></li><li><strong>모르는 곡을 저장하는 발굴파</strong><p>플레이리스트 끝에 자동으로 이어진 낯선 곡을 그냥 흘려보내지 않아요. 가수 이름을 눌러 이전 앨범까지 가 보고, 작은 공연장에서 좋았던 첫 곡을 집에 와서 다시 찾는 타입이에요.</p></li></ul></details>
 </section>
 <section id="quiz" class="panel content" hidden>
 <div class="quiz-top"><p id="scene" class="eyebrow"></p><p id="step" class="eyebrow"></p></div><progress id="progress" max="8" value="1" aria-label="질문 진행도"></progress>
@@ -35,6 +40,8 @@
 <textarea id="share-text" aria-label="복사할 결과" readonly hidden></textarea>
 <button id="restart" class="quiet">다시 해보기</button><a href="/test/">다른 테스트 보기 →</a>
 </section>
+<div class="so-tools" hidden></div>
+<aside class="so-related" aria-label="추천 테스트"><h2>이어서 해볼 테스트</h2><a href="/test/reading-style/"><img src="/test/reading-style/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>독서 성향 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/gallery-style/"><img src="/test/gallery-style/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>전시회 취향 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/movie-genre/"><img src="/test/movie-genre/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>영화 장르 취향 테스트</span><b aria-hidden="true">↗</b></a></aside>
 <div class="ad-container ad-bottom" aria-label="하단 광고"><ins class="adsbygoogle" style="display:block; min-height: 90px;" data-ad-client="ca-pub-6532882266109488" data-ad-slot="6135096954" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
 <div class="coupang-ad" aria-label="쿠팡 파트너스 광고">
 <script src="https://ads-partners.coupang.com/g.js"></script>

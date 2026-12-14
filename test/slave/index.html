@@ -2,12 +2,10 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=360, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="canonical" href="https://survivaloffice.com/test/slave/">
-    <title>태어난 날로 보는 조선시대 나의 이름(Feat. 노비)</title>
-  <meta name="description" content="태어난 날로 알아보는 조선시대 나의 이름 찾기">
-  <meta name="keywords" content="조선시대 이름, 노비 이름 테스트, 서바이벌오피스, 조선시대 심리테스트, 조선, 노비, 심리테스트, 테스트, 미니게임, ">
-
+    <title>조선시대 이름 짓기 · 생일로 알아보는 나의 이름 | 서바이벌 오피스</title>
+  <meta name="description" content="조선시대로 돌아가면 어떤 이름으로 불릴까요? 이야기 속 주인공이 되어 태어난 월과 일을 고르고 나만의 이름과 사연을 만나 보세요.">
   <!-- Google Adsense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6532882266109488" crossorigin="anonymous"></script>
   <meta name="google-adsense-account" content="ca-pub-6532882266109488">
@@ -22,8 +20,8 @@
   </script>
 
   <!-- Open Graph -->
-  <meta property="og:title" content="태어난 날로 보는 조선시대 나의 이름(Feat. 노비)" />
-  <meta property="og:description" content="태어난 날로 알아보는 조선시대 나의 이름 찾기" />
+  <meta property="og:title" content="조선시대 이름 짓기 · 생일로 알아보는 나의 이름">
+  <meta property="og:description" content="조선시대로 돌아가면 어떤 이름으로 불릴까요? 이야기 속 주인공이 되어 태어난 월과 일을 고르고 나만의 이름과 사연을 만나 보세요.">
   <meta property="og:url" content="https://survivaloffice.com/test/slave/" />
   <meta property="og:image" content="https://survivaloffice.com/images/slave1.png" />
   <meta property="og:type" content="website" />
@@ -33,12 +31,17 @@
   <script src="https://t1.kakaocdn.net/kakao_js_sdk/2.7.2/kakao.min.js" crossorigin="anonymous"></script>
 
   <link rel="stylesheet" href="style.css">
+<meta property="og:image:alt" content="조선시대 이름 짓기 · 생일로 알아보는 나의 이름">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/site-icon.png">
+<link rel="stylesheet" href="/test/discovery.css">
+<script defer src="/test/discovery.js"></script>
 </head>
 
 <body oncontextmenu="return false">
   <nav>
     <ul>
-      <li><a href="/">Home</a></li>
+      <li><a href="/">홈</a></li>
       <li><a href="/rest/">미니게임</a></li>
       <li><a href="/test/">테스트</a></li>
         <li><a href="/work/">생존키트</a></li>
@@ -129,13 +132,15 @@
       <div id="bottom-actions" style="display: none;">
         <button id="share-kakao">공유하기</button>
         <button id="restart-btn">다시하기</button>
-        <button id="other-test-btn" onclick="location.href='https://survivaloffice.com/test'">다른 테스트 하기</button>
+        <button id="other-test-btn" onclick="location.href='/test/'">다른 테스트 하기</button>
       </div>
     </section>
   </main>
 
   <!-- 하단 광고 -->
-  <div class="footer-ad-container">
+  <div class="so-tools" hidden></div>
+<aside class="so-related" aria-label="추천 테스트"><h2>이어서 해볼 테스트</h2><a href="/test/candy/"><img src="/images/test001.png" loading="lazy" decoding="async" width="58" height="48" alt=""><span>캔디 성격 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/character-personality/"><img src="/test/character-personality/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>캐릭터 성격 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/psychopath/"><img src="/images/psychopath1.png" loading="lazy" decoding="async" width="58" height="48" alt=""><span>싸이코패스 테스트</span><b aria-hidden="true">↗</b></a></aside>
+<div class="footer-ad-container">
     <ins class="adsbygoogle" style="display:block"
          data-ad-client="ca-pub-6532882266109488"
          data-ad-slot="6135096954"
@@ -160,7 +165,7 @@
 
   <script src="https://ads-partners.coupang.com/g.js"></script>
   <script>
-    new PartnersCoupang.G({ id: 810614, trackingCode: "AF4453761", subId: null, template: "carousel", width: "360", height: "100" });
+    if (window.PartnersCoupang?.G) new PartnersCoupang.G({ id: 810614, trackingCode: "AF4453761", subId: null, template: "carousel", width: String(Math.min(360, document.documentElement.clientWidth)), height: "100" });
   </script>
 </body>
 </html>

@@ -1,0 +1,108 @@
+/* Scoped to the public test and puzzle surfaces. */
+.so-title,.so-first,.so-tools,.so-related,.so-preview,.so-invite,.so-levels {
+  box-sizing:border-box; font-family:system-ui,"Malgun Gothic",sans-serif;
+  width:min(100% - 24px, 536px); margin:16px auto; line-height:1.5;
+  text-align:left; color:#1a3834; word-break:keep-all; overflow-wrap:anywhere;
+}
+.so-title {font-size:clamp(20px,6vw,27px);line-height:1.25;text-align:center;letter-spacing:-.05em;margin-bottom:10px}
+.so-first {color:var(--muted,#425452);margin:0 auto 17px;font-size:16px;text-align:center;font-weight:600}
+.so-invite {padding:12px 14px;border-radius:14px;background:#ebf6c9;font-weight:700;font-size:15px;text-align:center}
+.so-preview {font-size:15px;background:#ffffffde;border-radius:16px;border:1px solid #19333120;overflow:hidden}
+#start .so-preview {width:100%;margin:0;border:0;border-top:1px solid #263a3219;border-radius:0;background:#fffc}
+.so-preview summary {cursor:pointer;font-weight:700;padding:15px 20px;font-size:14px;text-align:center;color:var(--accent-dark,#244d45)}
+.so-preview ul {padding:0 20px 10px;margin:0;list-style:none}
+.so-preview li {border-top:1px solid #1233;padding:14px 0}
+.so-preview strong,.so-tools strong {font-size:17px;color:#165749}
+.so-preview p,.so-tools p {font:400 15px/1.65 system-ui,sans-serif;color:#3c5250;margin:6px 0 0;text-align:left}
+.so-tools p:empty,.so-tools strong:empty,.so-tools[hidden],.so-first[hidden] {display:none!important}
+.so-related,.so-tools {padding:18px;border-radius:20px;background:#fff;box-shadow:0 3px 15px #152d2710;border:1px solid #17302217}
+main > .so-related,main > .so-tools {width:min(100%,560px)}
+.so-related h2 {font:bold 18px/1.45 system-ui,sans-serif;text-align:left;color:#213632;margin:0 0 10px;letter-spacing:-.04em}
+.so-related a {display:flex;text-decoration:none;align-items:center;gap:12px;padding:9px 0;border-top:1px solid #edf1ec;color:#1a3834}
+.so-related a:last-child {padding-bottom:0}
+.so-related a:hover {color:#127360}
+.so-related a img {width:58px;height:48px;object-fit:cover;border-radius:10px;flex:none;margin:0}
+.so-related a span {font:650 15px/1.4 system-ui,sans-serif;color:inherit;letter-spacing:-.035em}
+.so-related a b {font:600 17px system-ui;margin-left:auto;color:#648178}
+.so-actions {display:grid;gap:9px}
+.so-tools p:not(:empty) + .so-actions {margin-top:15px}
+.so-actions button,.so-levels a {position:static;box-sizing:border-box;display:block;width:100%;height:auto;min-width:0;min-height:46px;padding:12px 8px;margin:0;border-radius:13px;text-decoration:none;transform:none;box-shadow:none;border:1px solid #c6dad2;background:#f6faf7;color:#185648;font:bold 15px/1.4 system-ui,sans-serif;cursor:pointer;text-align:center;white-space:normal}
+.so-actions button:first-child,.so-levels a[aria-current] {background:#165749;color:white;border-color:#165749}
+.so-tools textarea {display:block;width:100%;min-height:90px}
+.so-tools a {color:#065948;text-decoration:underline}
+.so-levels {display:flex;gap:6px;width:min(90vw,360px);margin:10px auto 18px}
+.so-levels a {min-height:42px;padding:10px}
+body:has(.so-title) {width:100%;max-width:100%;margin-inline:auto}
+body:has(.so-title) #app,body:has(.so-title) #bottom-actions {width:min(94vw,360px);flex-shrink:0}
+body:has(.so-title) #app {border-radius:22px}
+body:has(.so-title) #result-image {object-fit:contain}
+body:has(.so-title) #bottom-actions {gap:8px;margin:16px auto}
+body:has(.so-title) #bottom-actions button {min-width:0;flex:1 1 40%;min-height:48px;font:700 15px system-ui;padding:9px}
+body:has(.so-title) #bottom-actions #share-kakao {flex:1 0 100%;background:#fee500;color:#251f0d}
+body:has(.so-title) .screen.active .choice-btn {height:auto;min-height:50px;white-space:normal;line-height:1.4;padding:11px;font-size:15px}
+body:has(.so-title) .start-btn-container {width:80%;display:flex;justify-content:center}
+body:has(.so-title) .start-btn-container #start-btn {background:#153e37;color:#fff;width:100%;border-radius:16px;min-height:52px;font:750 18px system-ui;box-shadow:0 4px 0 #062e25;border:0}
+body:has(.so-title) .question-box {min-height:90px}
+#so-back {border:0;background:none;color:#304d44;cursor:pointer;min-height:44px;font:650 15px system-ui}
+#so-back:disabled {opacity:.42}
+#so-best {color:#176350;font-weight:700}
+body:has(.so-title) .footer-ad-container {max-width:100vw;overflow:hidden}
+body:has(.so-title) .game-container-wrapper {display:flex;align-items:center;flex-direction:column;width:100%}
+body:has(.so-title) .game-container-wrapper .ad-container {width:100%}
+body:has(.so-title) .game-container-wrapper #game-wrapper {flex:none}
+body:has(.so-title) #start-container #start-btn {padding:12px 24px;border-radius:14px;background:#16483f;color:white;border:0;font:700 17px system-ui}
+body:has(.so-title) .candy .candy-btn {font-size:16px;min-height:48px}
+body:has(.so-title) .candy #title {font-size:20px;line-height:1.45;word-break:keep-all}
+.so-preview:focus-within,.so-related a:focus-visible,.so-actions button:focus-visible {outline:3px solid #337b6d;outline-offset:2px}
+body:has(.so-title) > nav {padding:0;min-height:48px;background:#fff;box-sizing:border-box}
+body:has(.so-title) > nav ul {width:100%;height:auto;min-height:48px;box-sizing:border-box;display:flex;flex-flow:row nowrap;justify-content:center;align-items:center;gap:clamp(9px,3vw,24px);margin:0;padding:0 4px}
+body:has(.so-title) > nav ul li {flex:0 0 auto;width:auto;min-width:0;margin:0;padding:0}
+body:has(.so-title) > nav ul li a {display:block;white-space:nowrap;letter-spacing:-.05em;padding:13px 0;margin:0;font:650 clamp(12px,3.4vw,15px)/1.45 system-ui,sans-serif;color:#1a433b}
+#candy-count {display:block;color:#215a53;font:700 16px system-ui;margin:14px auto 0}
+.candy #title {font-family:system-ui,sans-serif;font-weight:650}
+.candy .question .progress {margin:10px auto 16px!important}
+.candy .question .progress-bar {background:#247468}
+body:has(.so-title) .candy .candy-btn {font-family:system-ui,sans-serif;height:auto;min-height:64px;line-height:1.5;padding:13px;border-radius:15px}
+body.so-answering .so-related,body.so-answering .so-preview,body.so-answering .so-levels {display:none}
+body:has(.so-title) #app:has(.screen.active .choices) {height:auto;min-height:510px;overflow:visible}
+body:has(.so-title) #app .screen.active:has(.choices) {position:relative;min-height:510px;padding-block:18px}
+body:has(.so-title) #app .screen.active .choices {max-width:94%}
+#finishScreen .so-tools{width:min(100%,370px);margin:10px auto}
+#finishScreen .so-actions {grid-template-columns:1fr 1fr}
+#finishScreen .so-actions button {font:700 14px/1.25 system-ui;height:auto}
+#finishScreen .so-actions button:first-child {grid-column:1/-1}
+body:has(.so-title) #game-wrapper:has(#result:not(.hidden)) {height:auto;max-height:none;overflow:visible;border:0}
+body:has(.so-title) #game-wrapper #result:not(.hidden) {position:relative;inset:auto;transform:none;height:auto;width:100%;min-height:0;padding:0 0 14px;display:flex;flex-direction:column;align-items:center}
+body:has(.so-title) #game-wrapper #result-image {display:block;max-width:100%;width:min(95%,350px);height:auto;max-height:52vh;object-fit:contain}
+body:has(.so-title) #game-wrapper #result-buttons {display:flex;gap:7px;flex-wrap:wrap;justify-content:center;position:static;transform:none}
+body:has(.so-title) #game-wrapper #result-buttons button {font:700 14px system-ui;min-height:44px;margin:0;padding:10px}
+body.so-answering .so-first {display:none}
+body:has(.so-title) #app .screen.active:has(.choices) {border-radius:inherit}
+body:has(.so-title) .game-container-wrapper .so-first {margin-bottom:10px}
+@media(max-width:370px){
+  body:has(.so-title) #app:not(:has(.screen.active .choices)) {height:143vw}
+  body:has(.so-title) #app #start-screen {background-size:contain}
+  body:has(.so-title) #app .start-btn-container {bottom:25px}
+  body:has(.so-title) #game-area:has(#question-container) {max-width:98vw}
+}
+
+@media (max-width: 380px) {
+  body:has(.so-tools) main.container,body:has(.so-tools) #app,
+  body:has(.so-tools) .container > article, body:has(.so-tools) .container > section,
+  body:has(.so-tools) .container img, body:has(.so-tools) .container button,
+  body:has(.so-tools) #bottom-actions {max-width:100%;box-sizing:border-box}
+  body:has(.so-tools) .container img {height:auto}
+  body:has(.so-tools) .container button {white-space:normal}
+}
+@media (max-width: 380px) {
+  body:has(.so-tools) .progress-container, body:has(.so-tools) .ad-container,
+  body:has(.so-tools) .footer-ad-container, body:has(.so-tools) .container.candy {
+    max-width:100%;
+    box-sizing:border-box;
+  }
+}
+body:has(> #app + .so-tools), body:has(> #app #start-screen):has(.so-tools) {max-width:100%;width:100%}
+@media (max-width: 420px) {
+  body:has(> #app #start-screen) nav ul {padding:10px 6px; gap:0; justify-content:space-evenly}
+  body:has(> #app #start-screen) nav a {display:block; padding:6px 3px; white-space:nowrap}
+}

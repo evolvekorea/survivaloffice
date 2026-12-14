@@ -9,7 +9,10 @@
 <!-- Google Adsense 코드 --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6532882266109488" crossorigin="anonymous"></script><meta name="google-adsense-account" content="ca-pub-6532882266109488">
 <!-- Google Analytics 코드 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-83W9F71F10"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-83W9F71F10');</script><meta property="og:image" content="https://survivaloffice.com/test/character-personality/cover.webp"><meta property="og:image:alt" content="등불을 든 수달과 나침반 여우, 별을 고치는 토끼, 구름을 끄는 고슴도치 모형"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="800"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="style.css">
 <script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.4/kakao.min.js" integrity="sha384-BGX7Wb16GmRFagri4bLJV2DgipVZaU2AI812GZtHtHzzDQJnfHasDXN5houxv45w" crossorigin="anonymous"></script>
-<script type="module" src="quiz.mjs"></script>
+<script type="module" src="quiz.mjs?discovery=1"></script>
+<link rel="icon" type="image/png" href="/site-icon.png">
+<link rel="stylesheet" href="/test/discovery.css">
+<script defer src="/test/discovery.js"></script>
 </head><body>
 <nav aria-label="사이트 메뉴"><a href="/">서바이벌 오피스</a><a href="/test/" aria-current="true">테스트</a><a href="/rest/">미니게임</a></nav>
 <main>
@@ -18,8 +21,10 @@
 <img class="cover" src="cover.webp" width="1200" height="800" fetchpriority="high" alt="등불을 든 수달과 나침반 여우, 별을 고치는 토끼, 구름을 끄는 고슴도치 모형">
 <div class="content">
 <h1>캐릭터 <em>성격 테스트</em></h1>
+<p class="so-first">문 앞에 길을 잃은 손님이 서 있다. 가장 먼저 할 일은?</p>
 <button id="begin" class="primary">나와 닮은 캐릭터 찾기 <span aria-hidden="true">↗</span></button>
 <small>8문항 · 약 1분 · 4가지 캐릭터</small></div>
+<details class="so-preview"><summary>결과 유형 4개 미리 보기</summary><ul><li><strong>등불 수달</strong><p>문제가 생기면 먼저 누가 당황했는지 살펴요. 팀 채팅에 ‘괜찮아요?’ 한마디를 보내는 수달이에요. 계획이 어긋난 날에도 그 한마디 덕분에 사람들이 다시 말을 꺼내요.</p></li><li><strong>나침반 여우</strong><p>머릿속이 복잡해지면 우선 지금 정할 것과 나중에 봐도 될 것을 나눠요. 길을 잃었을 때도 우선 어디서부터 헷갈렸는지 되짚는 여우예요.</p></li><li><strong>패치 토끼</strong><p>막히는 부분이 보이면 일단 손에 잡히는 재료로 작은 시제품을 만들어 봐요. 어디서 시작할지 막막할 때도 작은 시안을 보여주면 다 같이 의견을 내기 쉬워진다고 생각하는 토끼예요.</p></li><li><strong>구름 고슴도치</strong><p>당장 답이 나오지 않을 때 잠깐 창밖을 보거나 주변을 한 바퀴 돌아요. 다른 사람들이 지나친 단서를 한발 물러나 바라보면 서로 관계없어 보이던 일이 이어지기도 하는 고슴도치예요.</p></li></ul></details>
 </section>
 <section id="quiz" class="panel content" hidden>
 <div class="quiz-top"><p id="scene" class="eyebrow"></p><p id="step" class="eyebrow"></p></div><progress id="progress" max="8" value="1" aria-label="질문 진행도"></progress>
@@ -35,6 +40,8 @@
 <textarea id="share-text" aria-label="복사할 결과" readonly hidden></textarea>
 <button id="restart" class="quiet">다시 해보기</button><a href="/test/">다른 테스트 보기 →</a>
 </section>
+<div class="so-tools" hidden></div>
+<aside class="so-related" aria-label="추천 테스트"><h2>이어서 해볼 테스트</h2><a href="/test/autumn-type/"><img src="/images/autumn-type/autumn-type-thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>가을 성격 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/leaf-color/"><img src="/images/leaf-color/leaf-color-main.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>단풍색 성격 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/candy/"><img src="/images/test001.png" loading="lazy" decoding="async" width="58" height="48" alt=""><span>캔디 성격 테스트</span><b aria-hidden="true">↗</b></a></aside>
 <div class="ad-container ad-bottom" aria-label="하단 광고"><ins class="adsbygoogle" style="display:block; min-height: 90px;" data-ad-client="ca-pub-6532882266109488" data-ad-slot="6135096954" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
 <div class="coupang-ad" aria-label="쿠팡 파트너스 광고">
 <script src="https://ads-partners.coupang.com/g.js"></script>

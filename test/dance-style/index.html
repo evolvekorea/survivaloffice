@@ -9,7 +9,10 @@
 <!-- Google Adsense 코드 --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6532882266109488" crossorigin="anonymous"></script><meta name="google-adsense-account" content="ca-pub-6532882266109488">
 <!-- Google Analytics 코드 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-83W9F71F10"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-83W9F71F10');</script><meta property="og:image" content="https://survivaloffice.com/test/dance-style/cover.webp"><meta property="og:image:alt" content="해 질 무렵 나무 마루에서 붉은 천을 펼치는 사람과 뒤에서 춤추는 두 사람"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="800"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="style.css">
 <script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.4/kakao.min.js" integrity="sha384-BGX7Wb16GmRFagri4bLJV2DgipVZaU2AI812GZtHtHzzDQJnfHasDXN5houxv45w" crossorigin="anonymous"></script>
-<script type="module" src="quiz.mjs"></script>
+<script type="module" src="quiz.mjs?discovery=1"></script>
+<link rel="icon" type="image/png" href="/site-icon.png">
+<link rel="stylesheet" href="/test/discovery.css">
+<script defer src="/test/discovery.js"></script>
 </head><body>
 <nav aria-label="사이트 메뉴"><a href="/">서바이벌 오피스</a><a href="/test/" aria-current="true">테스트</a><a href="/rest/">미니게임</a></nav>
 <main>
@@ -18,8 +21,10 @@
 <img class="cover" src="cover.webp" width="1200" height="800" fetchpriority="high" alt="해 질 무렵 나무 마루에서 붉은 천을 펼치는 사람과 뒤에서 춤추는 두 사람">
 <div class="content">
 <h1>춤 <em>성향 테스트</em></h1>
+<p class="so-first">친구가 같이 춤을 배워보자고 한다. 뭘 하면 시작하기 편할까?</p>
 <button id="begin" class="primary">나의 춤 성향 알아보기 <span aria-hidden="true">↗</span></button>
 <small>8문항 · 약 1분 · 4가지 춤 유형</small></div>
+<details class="so-preview"><summary>결과 유형 4개 미리 보기</summary><ul><li><strong>한 동작씩 익히는 연습파</strong><p>처음 보는 춤도 ‘오른발이 먼저, 그다음 팔’처럼 나누면 금방 따라가요. 헷갈리던 부분이 어느 순간 음악에 자연스럽게 붙을 때 가장 기분이 좋아요.</p></li><li><strong>박자에 답하는 즉흥파</strong><p>노래를 틀어두면 예상 못 한 소리가 나올 때 몸이 먼저 반응해요. 같은 구간도 어제는 발이, 오늘은 어깨가 움직이는 게 재미있어요.</p></li><li><strong>옆 사람과 맞추는 호흡파</strong><p>혼자 할 때는 대충 넘어가던 동작도 다 같이 같은 박자에 멈추면 갑자기 재미있어져요. 옆 사람의 시선이나 발소리만으로도 언제 다음 동작이 나올지 짐작하는 편이에요.</p></li><li><strong>움직임으로 말하는 표현파</strong><p>같은 손짓도 손을 뻗는 속도에 따라 인사가 되거나 작별이 될 수 있다고 느껴요. 어떤 동작을 할지보다 그 장면이 어떤 느낌으로 남았으면 좋을지 먼저 생각해요.</p></li></ul></details>
 </section>
 <section id="quiz" class="panel content" hidden>
 <div class="quiz-top"><p id="scene" class="eyebrow"></p><p id="step" class="eyebrow"></p></div><progress id="progress" max="8" value="1" aria-label="질문 진행도"></progress>
@@ -35,6 +40,8 @@
 <textarea id="share-text" aria-label="복사할 결과" readonly hidden></textarea>
 <button id="restart" class="quiet">다시 해보기</button><a href="/test/">다른 테스트 보기 →</a>
 </section>
+<div class="so-tools" hidden></div>
+<aside class="so-related" aria-label="추천 테스트"><h2>이어서 해볼 테스트</h2><a href="/test/cosplay-style/"><img src="/test/cosplay-style/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>코스프레 성향 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/poorrich/"><img src="/images/poorrich.png" loading="lazy" decoding="async" width="58" height="48" alt=""><span>부자 vs 거지 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/baseball-fan-style/"><img src="/test/baseball-fan-style/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>야구 응원 스타일 테스트</span><b aria-hidden="true">↗</b></a></aside>
 <div class="ad-container ad-bottom" aria-label="하단 광고"><ins class="adsbygoogle" style="display:block; min-height: 90px;" data-ad-client="ca-pub-6532882266109488" data-ad-slot="6135096954" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
 <div class="coupang-ad" aria-label="쿠팡 파트너스 광고">
 <script src="https://ads-partners.coupang.com/g.js"></script>

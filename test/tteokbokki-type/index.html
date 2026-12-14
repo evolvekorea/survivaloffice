@@ -9,7 +9,10 @@
 <!-- Google Adsense 코드 --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6532882266109488" crossorigin="anonymous"></script><meta name="google-adsense-account" content="ca-pub-6532882266109488">
 <!-- Google Analytics 코드 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-83W9F71F10"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-83W9F71F10');</script><meta property="og:image" content="https://survivaloffice.com/test/tteokbokki-type/cover.webp"><meta property="og:image:alt" content="빨간 국물, 로제, 치즈, 간장 떡볶이 네 접시를 차린 분식집 테이블"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="800"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="style.css">
 <script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.4/kakao.min.js" integrity="sha384-BGX7Wb16GmRFagri4bLJV2DgipVZaU2AI812GZtHtHzzDQJnfHasDXN5houxv45w" crossorigin="anonymous"></script>
-<script type="module" src="quiz.mjs"></script>
+<script type="module" src="quiz.mjs?discovery=1"></script>
+<link rel="icon" type="image/png" href="/site-icon.png">
+<link rel="stylesheet" href="/test/discovery.css">
+<script defer src="/test/discovery.js"></script>
 </head><body>
 <nav aria-label="사이트 메뉴"><a href="/">서바이벌 오피스</a><a href="/test/" aria-current="true">테스트</a><a href="/rest/">미니게임</a></nav>
 <main>
@@ -18,8 +21,10 @@
 <img class="cover" src="cover.webp" width="1200" height="800" fetchpriority="high" alt="빨간 국물, 로제, 치즈, 간장 떡볶이 네 접시를 차린 분식집 테이블">
 <div class="content">
 <h1>떡볶이 <em>취향 테스트</em></h1>
+<p class="so-first">점심 메뉴를 정하는 단톡방에 「난 다 좋아」만 세 번 올라왔다.</p>
 <button id="begin" class="primary">내 떡볶이 유형 알아보기 <span aria-hidden="true">↗</span></button>
 <small>8문항 · 약 1분 · 4가지 맛</small></div>
+<details class="so-preview"><summary>결과 유형 4개 미리 보기</summary><ul><li><strong>판을 여는 국물떡볶이</strong><p>단톡방에 「아무거나」만 오가면 먼저 날짜와 장소를 올리는 편이에요. 국물떡볶이처럼 존재감이 확실해서 흐지부지될 뻔한 모임도 일단 시작하게 만들어요.</p></li><li><strong>입맛을 맞추는 로제 떡볶이</strong><p>한 명은 매운맛, 한 명은 순한 맛을 원할 때 두 사람 모두 한입씩 즐길 방법이 떠올라요. 어색한 자리에서도 각자의 취향을 묻는 덕분에 사람들이 편하게 의견을 내요.</p></li><li><strong>한 수 더하는 치즈 떡볶이</strong><p>늘 가던 가게에서도 처음 보는 토핑이나 조합부터 눈에 들어와요. 아무 계획 없던 저녁에 짧은 산책이나 웃긴 사진 한 장을 더해 오래 기억할 순간을 만들어요.</p></li><li><strong>속도를 지키는 간장 떡볶이</strong><p>사람 많은 신상 가게 앞에서는 줄부터 보고, 여유 있게 먹을 자리가 있는지 살펴요. 담백한 간장 떡볶이처럼 편안한 흐름을 만들어 같이 있는 사람도 한숨 돌리게 해요.</p></li></ul></details>
 </section>
 <section id="quiz" class="panel content" hidden>
 <div class="quiz-top"><p id="scene" class="eyebrow"></p><p id="step" class="eyebrow"></p></div><progress id="progress" max="8" value="1" aria-label="질문 진행도"></progress>
@@ -35,6 +40,8 @@
 <textarea id="share-text" aria-label="복사할 결과" readonly hidden></textarea>
 <button id="restart" class="quiet">다시 해보기</button><a href="/test/">다른 테스트 보기 →</a>
 </section>
+<div class="so-tools" hidden></div>
+<aside class="so-related" aria-label="추천 테스트"><h2>이어서 해볼 테스트</h2><a href="/test/movie-genre/"><img src="/test/movie-genre/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>영화 장르 취향 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/playlist-style/"><img src="/test/playlist-style/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>플레이리스트 취향 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/strawberry-dessert/"><img src="/test/strawberry-dessert/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>딸기 디저트 취향 테스트</span><b aria-hidden="true">↗</b></a></aside>
 <div class="ad-container ad-bottom" aria-label="하단 광고"><ins class="adsbygoogle" style="display:block; min-height: 90px;" data-ad-client="ca-pub-6532882266109488" data-ad-slot="6135096954" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
 <div class="coupang-ad" aria-label="쿠팡 파트너스 광고">
 <script src="https://ads-partners.coupang.com/g.js"></script>

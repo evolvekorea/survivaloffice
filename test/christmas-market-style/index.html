@@ -9,7 +9,10 @@
 <!-- Google Adsense 코드 --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6532882266109488" crossorigin="anonymous"></script><meta name="google-adsense-account" content="ca-pub-6532882266109488">
 <!-- Google Analytics 코드 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-83W9F71F10"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-83W9F71F10');</script><meta property="og:image" content="https://survivaloffice.com/test/christmas-market-style/cover.webp"><meta property="og:image:alt" content="커다란 트리와 전구가 켜진 겨울 야외 장터에서 두 사람이 공방과 먹거리 부스 사이를 걷는 그림"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="800"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="style.css">
 <script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.4/kakao.min.js" integrity="sha384-BGX7Wb16GmRFagri4bLJV2DgipVZaU2AI812GZtHtHzzDQJnfHasDXN5houxv45w" crossorigin="anonymous"></script>
-<script type="module" src="quiz.mjs"></script>
+<script type="module" src="quiz.mjs?discovery=1"></script>
+<link rel="icon" type="image/png" href="/site-icon.png">
+<link rel="stylesheet" href="/test/discovery.css">
+<script defer src="/test/discovery.js"></script>
 </head><body>
 <nav aria-label="사이트 메뉴"><a href="/">서바이벌 오피스</a><a href="/test/" aria-current="true">테스트</a><a href="/rest/">미니게임</a></nav>
 <main>
@@ -18,8 +21,10 @@
 <img class="cover" src="cover.webp" width="1200" height="800" fetchpriority="high" alt="커다란 트리와 전구가 켜진 겨울 야외 장터에서 두 사람이 공방과 먹거리 부스 사이를 걷는 그림">
 <div class="content">
 <h1>크리스마스 마켓 <em>취향 테스트</em></h1>
+<p class="so-first">퇴근하고 친구와 크리스마스 마켓에 들어섰다. 어디로 먼저 걸어갈까?</p>
 <button id="begin" class="primary">내 마켓 취향 알아보기 <span aria-hidden="true">↗</span></button>
 <small>8문항 · 약 1분 · 4가지 마켓 취향</small></div>
+<details class="so-preview"><summary>결과 유형 4개 미리 보기</summary><ul><li><strong>불빛 따라 걷는 야경파</strong><p>시장 입구에서 트리가 보이면 곧장 어디로 갈지 정하기 전에 한 바퀴 걷고 싶어요. 상점 유리나 젖은 바닥에 불빛이 비치는 곳에서 뜻밖에 오래 머물고, 집에 돌아와서는 어둠 속에서 하나둘 켜지던 조명이 먼저 떠올라요.</p></li><li><strong>따뜻한 한입을 찾는 먹거리파</strong><p>군것질 냄새가 나면 어느 부스에서 나는지 자연스럽게 발길이 돌아가요. 특별히 큰 메뉴를 정해두기보다 종이봉투를 열어 친구와 한입씩 나누며 추위가 가시는 순간을 좋아해요.</p></li><li><strong>작은 장식을 고르는 소품파</strong><p>멀리서 잘 보이는 조명도 좋지만, 진열대에 가까이 가서 장식 표면의 붓 자국을 보는 게 더 재미있어요. 집에 걸어둘지 작은 선물로 줄지 생각하며 물건을 고르고, 왜 하필 그런 모양으로 만들었는지 묻고 싶어져요.</p></li><li><strong>공연 끝까지 듣는 무대파</strong><p>사람 사이에서 연주 소리가 들리면 어디서 나는지 찾아가요. 낯선 곡도 한 소절 듣다 보면 멈춰 서게 되고, 공연이 끝나 박수 소리가 날 때까지 그 자리를 떠나고 싶지 않아요.</p></li></ul></details>
 </section>
 <section id="quiz" class="panel content" hidden>
 <div class="quiz-top"><p id="scene" class="eyebrow"></p><p id="step" class="eyebrow"></p></div><progress id="progress" max="8" value="1" aria-label="질문 진행도"></progress>
@@ -35,6 +40,8 @@
 <textarea id="share-text" aria-label="복사할 결과" readonly hidden></textarea>
 <button id="restart" class="quiet">다시 해보기</button><a href="/test/">다른 테스트 보기 →</a>
 </section>
+<div class="so-tools" hidden></div>
+<aside class="so-related" aria-label="추천 테스트"><h2>이어서 해볼 테스트</h2><a href="/test/winter-travel/"><img src="/test/winter-travel/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>겨울 여행 스타일 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/strawberry-dessert/"><img src="/test/strawberry-dessert/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>딸기 디저트 취향 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/gift-style/"><img src="/test/gift-style/cover-illustrated.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>선물 취향 심리테스트</span><b aria-hidden="true">↗</b></a></aside>
 <div class="ad-container ad-bottom" aria-label="하단 광고"><ins class="adsbygoogle" style="display:block; min-height: 90px;" data-ad-client="ca-pub-6532882266109488" data-ad-slot="6135096954" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
 <div class="coupang-ad" aria-label="쿠팡 파트너스 광고">
 <script src="https://ads-partners.coupang.com/g.js"></script>

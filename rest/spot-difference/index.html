@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <title>틀린그림 찾기 시즌1 | Survival Office</title>
-  <meta name="description" content="귀여운 그림 5개 중 무작위 3문제! 문제마다 60초 안에 서로 다른 부분 5개를 찾아보세요.">
+  <title>틀린그림찾기 게임 · 60초 안에 5곳 찾기 | 서바이벌 오피스</title>
+  <meta name="description" content="두 그림을 비교해 서로 다른 부분 다섯 곳을 찾아보세요. 다섯 장면 중 무작위 세 장면에 도전하고 나의 최고 기록을 친구와 겨뤄 보세요.">
   <link rel="canonical" href="https://survivaloffice.com/rest/spot-difference/">
-  <meta property="og:title" content="틀린그림 찾기 시즌1">
-  <meta property="og:description" content="무작위로 나오는 3문제에서 60초 안에 틀린 부분 5개를 찾아보세요.">
+  <meta property="og:title" content="틀린그림찾기 게임 · 60초 안에 5곳 찾기">
+  <meta property="og:description" content="두 그림을 비교해 서로 다른 부분 다섯 곳을 찾아보세요. 다섯 장면 중 무작위 세 장면에 도전하고 나의 최고 기록을 친구와 겨뤄 보세요.">
   <meta property="og:url" content="https://survivaloffice.com/rest/spot-difference/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Survival Office">
@@ -33,6 +33,9 @@
   </script>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="season1.css?v=20260812-4">
+<link rel="icon" type="image/png" href="/site-icon.png">
+<link rel="stylesheet" href="/test/discovery.css">
+<script defer src="/test/discovery.js"></script>
 </head>
 <body>
   <nav class="site-nav" aria-label="주요 메뉴">
@@ -42,7 +45,7 @@
   <main>
     <header class="hero">
       <span>SPOT THE DIFFERENCE · SEASON 1</span>
-      <h1>틀린그림 찾기 시즌1</h1>
+      <h1>틀린그림찾기 시즌 1</h1>
       <p>두 그림을 비교하고 60초 안에 서로 다른 부분 5개를 모두 찾아보세요!</p>
     </header>
     <section class="game-card" aria-labelledby="gameTitle">
@@ -52,7 +55,8 @@
       <span>5 SCENES · RANDOM 3</span>
         <h2>세 장면에 도전해볼까요?</h2>
         <p>5개 장면 중 3개가 무작위로 나와요.<br>문제마다 60초, 막히면 힌트를 눌러보세요.</p>
-        <button id="startButton" type="button">게임 시작</button>
+        <p id="so-best">첫 기록에 도전하세요</p>
+<button id="startButton" type="button">게임 시작</button>
       </div>
       <div id="playScreen" hidden>
         <div class="status-bar">
@@ -83,10 +87,12 @@
         <h2 id="finishTitle">전부 찾았어요</h2>
         <p id="finishText">총 걸린 시간</p>
         <strong id="finalTime">00:00.0</strong>
-        <button id="restartButton" type="button">새 게임 시작</button>
+        <div class="so-tools" hidden></div>
+<button id="restartButton" type="button">새 게임 시작</button>
       </div>
     </section>
-    <section class="how-to">
+    <aside class="so-related" aria-label="추천 테스트"><h2>이어서 해볼 테스트</h2><a href="/test/mentalmath1/"><img src="/images/mentalmath1main_a.png" loading="lazy" decoding="async" width="58" height="48" alt=""><span>암산능력평가</span><b aria-hidden="true">↗</b></a><a href="/test/eyetest/"><img src="/images/eyetest.png" loading="lazy" decoding="async" width="58" height="48" alt=""><span>동체시력 테스트 - 초급편</span><b aria-hidden="true">↗</b></a><a href="/test/reading-style/"><img src="/test/reading-style/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>독서 성향 테스트</span><b aria-hidden="true">↗</b></a></aside>
+<section class="how-to">
       <h2>게임 방법</h2>
       <div>
         <p><b>1</b><span>5개 장면 중 3개가 무작위로 나와요.</span></p>

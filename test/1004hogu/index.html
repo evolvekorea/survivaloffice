@@ -4,10 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <link rel="canonical" href="https://survivaloffice.com/test/1004hogu/">
-    <title>천사 vs 호구 테스트</title>
-    <meta name="description" content="나는 천사인가? 호구인가? 천사 vs 호구 테스트">
-    <meta name="keywords" content="천사, 호구, 천사테스트, 호구테스트, 천사호구, 성격 테스트, 성격테스트, 심리 테스트, 심리테스트, MBTI, 서바이벌오피스">
-    
+    <title>천사 vs 호구 테스트 · 부탁을 거절하는 나의 방식 | 서바이벌 오피스</title>
+    <meta name="description" content="주변 사람의 부탁을 받으면 어디까지 들어주나요? 일상 속 선택으로 나의 배려 방식과 거절 습관을 확인하고 결과 카드를 나눠 보세요.">
     <!-- Google Adsense 코드 -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6532882266109488"
     crossorigin="anonymous"></script>
@@ -23,8 +21,8 @@
     </script>
 
     <!-- Open Graph 메타태그 -->
-    <meta property="og:title" content="천사 vs 호구 테스트" />
-    <meta property="og:description" content="나는 천사인가? 호구인가? 천사 vs 호구 테스트" />
+    <meta property="og:title" content="천사 vs 호구 테스트 · 부탁을 거절하는 나의 방식">
+    <meta property="og:description" content="주변 사람의 부탁을 받으면 어디까지 들어주나요? 일상 속 선택으로 나의 배려 방식과 거절 습관을 확인하고 결과 카드를 나눠 보세요.">
     <meta property="og:url" content="https://survivaloffice.com/test/1004hogu/" />
     <meta property="og:image" content="https://survivaloffice.com/images/1004hogu1.png" />
     <meta property="og:type" content="website" />
@@ -32,13 +30,18 @@
 
     <!-- CSS 스타일시트 추가 -->
     <link rel="stylesheet" href="style.css">
-    </head>
+    <meta property="og:image:alt" content="천사 vs 호구 테스트 · 부탁을 거절하는 나의 방식">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/site-icon.png">
+<link rel="stylesheet" href="/test/discovery.css">
+<script defer src="/test/discovery.js"></script>
+</head>
 
     <body oncontextmenu="return false">
 
         <nav>
             <ul>
-              <li><a href="/">Home</a></li>
+              <li><a href="/">홈</a></li>
               <li><a href="/rest/">미니게임</a></li>
               <li><a href="/test/">테스트</a></li>
         <li><a href="/work/">생존키트</a></li>
@@ -57,7 +60,9 @@
         </div>
 
 
-  <div id="app">
+  <h1 class="so-title">천사 vs 호구 테스트</h1>
+<p class="so-first">친구가 또 돈이 없다고 밥을 사달라 한다.</p>
+<div id="app">
 
     <!-- 1. 시작 화면 -->
     <div id="start-screen" class="screen active">
@@ -104,19 +109,21 @@
     <button id="restart-btn">
       다시하기
     </button>
-    <button id="other-test-btn" onclick="location.href='https://survivaloffice.com/test'">
+    <button id="other-test-btn" onclick="location.href='/test/'">
     다른 테스트 하기
     </button>
   </div>
 
 
   <!-- 하단 광고 -->
-  <div class="footer-ad-container">
+  <div class="so-tools" hidden></div>
+<aside class="so-related" aria-label="추천 테스트"><h2>이어서 해볼 테스트</h2><a href="/test/mi/"><img src="/images/test002.png" loading="lazy" decoding="async" width="58" height="48" alt=""><span>미룬이 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/commute-layer/"><img src="/test/commute-layer/cover-illustrated.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>출근길 옷차림 심리테스트</span><b aria-hidden="true">↗</b></a><a href="/test/jumggon/"><img src="/images/jumggon1.png" loading="lazy" decoding="async" width="58" height="48" alt=""><span>젊꼰 테스트</span><b aria-hidden="true">↗</b></a></aside>
+<div class="footer-ad-container">
     <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6532882266109488" data-ad-slot="6135096954" data-ad-format="auto" data-full-width-responsive="true"></ins>
   </div>
 
   <!-- 스크립트 -->
-  <script type="module" src="script.js"></script>
+  <script type="module" src="script.js?v=20261214"></script>
   <script>
     document.addEventListener("contextmenu", e => e.preventDefault());
         document.addEventListener("DOMContentLoaded", () => {
@@ -140,7 +147,7 @@
 
   <script src="https://ads-partners.coupang.com/g.js"></script>
   <script>
-    new PartnersCoupang.G({ id: 810614, trackingCode: "AF4453761", subId: null, template: "carousel", width: "360", height: "100" });
+    if (window.PartnersCoupang?.G) new PartnersCoupang.G({ id: 810614, trackingCode: "AF4453761", subId: null, template: "carousel", width: String(Math.min(360, document.documentElement.clientWidth)), height: "100" });
   </script>
 </body>
 </html>

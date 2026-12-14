@@ -40,8 +40,8 @@ document.addEventListener("DOMContentLoaded", () => {
   // ✅ 결과 이미지 경로 (프리로드 대상)
   // =========================
   const RESULT_IMAGES = {
-    angel: "https://www.survivaloffice.com/images/1004hogu3.png",
-    hogu:  "https://www.survivaloffice.com/images/1004hogu2.png"
+    angel: "https://survivaloffice.com/images/1004hogu3.png",
+    hogu:  "https://survivaloffice.com/images/1004hogu2.png"
   };
 
   // =========================
@@ -266,7 +266,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const finalImage = imageUrl && imageUrl.length > 0
       ? imageUrl
-      : "https://www.survivaloffice.com/images/1004hogu.png";
+      : "https://survivaloffice.com/images/1004hogu.png";
 
     Kakao.Link.sendDefault({
       objectType: "feed",
@@ -275,16 +275,16 @@ document.addEventListener("DOMContentLoaded", () => {
         description: "나는 천사일까, 호구일까? 10문항으로 간단 체크!",
         imageUrl: finalImage,
         link: {
-          mobileWebUrl: "https://www.survivaloffice.com/test/1004hogu",
-          webUrl:       "https://www.survivaloffice.com/test/1004hogu"
+          mobileWebUrl: "https://survivaloffice.com/test/1004hogu/",
+          webUrl:       "https://survivaloffice.com/test/1004hogu/"
         }
       },
       buttons: [
         {
           title: "테스트 하러 가기",
           link: {
-            mobileWebUrl: "https://www.survivaloffice.com/test/1004hogu",
-            webUrl:       "https://www.survivaloffice.com/test/1004hogu"
+            mobileWebUrl: "https://survivaloffice.com/test/1004hogu/",
+            webUrl:       "https://survivaloffice.com/test/1004hogu/"
           }
         }
       ]

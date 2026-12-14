@@ -6,20 +6,16 @@
     name="viewport"
     content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
   />
-  <title>가을 타나봐 테스트</title>
-  <meta name="description" content="나 가을 타나봐~ 테스트" />
-  <meta
-    name="keywords"
-    content="가을, 가을테스트, fall, 가을타나봐, 환절기, 가을타나봐테스트, 성격테스트, 심리테스트, MBTI, 서바이벌오피스, 벼, 수확, 쌀, 우체통, 단풍, 낙엽, 독서, 축제, 억새, 댑싸리, 불꽃놀이"
-  />
+  <title>가을 타나봐 테스트 · 나의 가을 감성 지수 | 서바이벌 오피스</title>
+  <meta name="description" content="선선한 날씨에 유독 마음이 싱숭생숭한가요? 일상 속 선택으로 나의 가을 감성을 퍼센트와 유형으로 확인해 보세요.">
   <meta name="theme-color" content="#fffaf4" />
 
   <!-- Canonical -->
   <link rel="canonical" href="https://survivaloffice.com/test/fall/">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="가을 타나봐 테스트" />
-  <meta property="og:description" content="나 가을 타나봐~ 테스트" />
+  <meta property="og:title" content="가을 타나봐 테스트 · 나의 가을 감성 지수">
+  <meta property="og:description" content="선선한 날씨에 유독 마음이 싱숭생숭한가요? 일상 속 선택으로 나의 가을 감성을 퍼센트와 유형으로 확인해 보세요.">
   <meta property="og:url" content="https://survivaloffice.com/test/fall/" />
   <meta property="og:image" content="https://survivaloffice.com/images/fallmain.png" />
   <meta property="og:type" content="website" />
@@ -52,12 +48,16 @@
 
   <!-- CSS -->
   <link rel="stylesheet" href="style.css" />
+<meta property="og:image:alt" content="가을 타나봐 테스트 · 나의 가을 감성 지수">
+<link rel="icon" type="image/png" href="/site-icon.png">
+<link rel="stylesheet" href="/test/discovery.css">
+<script defer src="/test/discovery.js"></script>
 </head>
 
 <body oncontextmenu="return false">
   <nav aria-label="주요 메뉴">
     <ul>
-      <li><a href="/">Home</a></li>
+      <li><a href="/">홈</a></li>
       <li><a href="/rest/">미니게임</a></li>
       <li><a href="/test/">테스트</a></li>
         <li><a href="/work/">생존키트</a></li>
@@ -77,7 +77,9 @@
     ></ins>
   </div>
 
-  <div id="app" aria-live="polite">
+  <h1 class="so-title">가을 타나봐 테스트</h1>
+<p class="so-first">요즘 나의 기분과 생활 습관은 얼마나 달라졌을까?</p>
+<div id="app" aria-live="polite">
     <!-- 1) 시작 화면 -->
     <section id="start-screen" class="screen active" aria-label="시작 화면">
       <img
@@ -158,13 +160,15 @@
   <div id="bottom-actions" style="display:none;">
     <button id="share-kakao" type="button">공유하기</button>
     <button id="restart-btn" type="button">다시하기</button>
-    <button id="other-test-btn" type="button" onclick="location.href='https://survivaloffice.com/test'">
+    <button id="other-test-btn" type="button" onclick="location.href='/test/'">
       다른 테스트 하기
     </button>
   </div>
 
   <!-- 하단 광고 -->
-  <div class="footer-ad-container" role="complementary" aria-label="하단 광고">
+  <div class="so-tools" hidden></div>
+<aside class="so-related" aria-label="추천 테스트"><h2>이어서 해볼 테스트</h2><a href="/test/hsp/"><img src="/images/hsp1.png" loading="lazy" decoding="async" width="58" height="48" alt=""><span>나의 예민함 정도 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/egenteto/"><img src="/images/egenteto1.png" loading="lazy" decoding="async" width="58" height="48" alt=""><span>에겐 vs 테토 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/leaf-color/"><img src="/images/leaf-color/leaf-color-main.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>단풍색 성격 테스트</span><b aria-hidden="true">↗</b></a></aside>
+<div class="footer-ad-container" role="complementary" aria-label="하단 광고">
     <ins
       class="adsbygoogle"
       style="display:block; min-height: 90px;"
@@ -176,7 +180,7 @@
   </div>
 
   <!-- 스크립트 -->
-  <script type="module" src="script.js"></script>
+  <script type="module" src="script.js?v=20261214"></script>
   <script>
     document.addEventListener("contextmenu", e => e.preventDefault());
     document.addEventListener("DOMContentLoaded", () => {
@@ -194,7 +198,7 @@
   <!-- 쿠팡 파트너스 -->
   <script src="https://ads-partners.coupang.com/g.js"></script>
   <script>
-    new PartnersCoupang.G({
+    if (window.PartnersCoupang?.G) new PartnersCoupang.G({
       id: 810614,
       trackingCode: "AF4453761",
       subId: null,

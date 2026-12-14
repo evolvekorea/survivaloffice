@@ -9,7 +9,10 @@
 <!-- Google Adsense 코드 --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6532882266109488" crossorigin="anonymous"></script><meta name="google-adsense-account" content="ca-pub-6532882266109488">
 <!-- Google Analytics 코드 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-83W9F71F10"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-83W9F71F10');</script><meta property="og:image" content="https://survivaloffice.com/test/winter-travel/cover.webp"><meta property="og:image:alt" content="눈길과 겨울 야시장, 바닷가 숙소와 따뜻한 식당을 담은 겨울 여행 일러스트"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="800"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="style.css">
 <script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.4/kakao.min.js" integrity="sha384-BGX7Wb16GmRFagri4bLJV2DgipVZaU2AI812GZtHtHzzDQJnfHasDXN5houxv45w" crossorigin="anonymous"></script>
-<script type="module" src="quiz.mjs"></script>
+<script type="module" src="quiz.mjs?discovery=1"></script>
+<link rel="icon" type="image/png" href="/site-icon.png">
+<link rel="stylesheet" href="/test/discovery.css">
+<script defer src="/test/discovery.js"></script>
 </head><body>
 <nav aria-label="사이트 메뉴"><a href="/">서바이벌 오피스</a><a href="/test/" aria-current="true">테스트</a><a href="/rest/">미니게임</a></nav>
 <main>
@@ -18,8 +21,10 @@
 <img class="cover" src="cover.webp" width="1200" height="800" fetchpriority="high" alt="눈길과 겨울 야시장, 바닷가 숙소와 따뜻한 식당을 담은 겨울 여행 일러스트">
 <div class="content">
 <h1>겨울 여행 <em>스타일 테스트</em></h1>
+<p class="so-first">겨울 주말 이틀이 비었다. 지도에 가장 먼저 찍는 곳은?</p>
 <button id="begin" class="primary">내 겨울 여행 스타일 알아보기 <span aria-hidden="true">↗</span></button>
 <small>8문항 · 약 1분 · 4가지 여행 유형</small></div>
+<details class="so-preview"><summary>결과 유형 4개 미리 보기</summary><ul><li><strong>눈길 따라 걷는 탐험가</strong><p>차에서 내리자마자 바람이 어디서 부는지 느끼고, 평소에는 볼 수 없는 풍경 앞에서 오래 멈춰요. 많이 돌아다녀서가 아니라 걷는 동안 주변을 내 속도로 볼 수 있어서 여행이 좋아요.</p></li><li><strong>불빛을 쫓는 밤마실러</strong><p>저녁에 불이 켜지기 시작하면 숙소에 돌아갈 생각이 싹 사라져요. 겨울 시장의 노래나 광장에 모인 사람들처럼 그날 그 자리에서만 만날 수 있는 장면이 기억에 남아요.</p></li><li><strong>창가에 오래 머무는 쉼표형</strong><p>이번 여행에서 가장 하고 싶은 일은 시계를 덜 보는 거예요. 먼 곳까지 와서도 창밖의 파도를 보거나 평소 못 읽던 책을 마저 읽는 시간이 아깝지 않아요.</p></li><li><strong>한 그릇으로 기억하는 미식가</strong><p>여행이 끝난 뒤에도 뜨거운 국물과 옆자리 사람들의 말소리가 같이 떠올라요. 유명한 이름을 모아 방문하기보다 그 동네 사람들이 평소 어떤 음식을 먹는지 궁금해요.</p></li></ul></details>
 </section>
 <section id="quiz" class="panel content" hidden>
 <div class="quiz-top"><p id="scene" class="eyebrow"></p><p id="step" class="eyebrow"></p></div><progress id="progress" max="8" value="1" aria-label="질문 진행도"></progress>
@@ -35,6 +40,8 @@
 <textarea id="share-text" aria-label="복사할 결과" readonly hidden></textarea>
 <button id="restart" class="quiet">다시 해보기</button><a href="/test/">다른 테스트 보기 →</a>
 </section>
+<div class="so-tools" hidden></div>
+<aside class="so-related" aria-label="추천 테스트"><h2>이어서 해볼 테스트</h2><a href="/test/strawberry-dessert/"><img src="/test/strawberry-dessert/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>딸기 디저트 취향 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/tteokbokki-type/"><img src="/test/tteokbokki-type/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>떡볶이 취향 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/christmas-market-style/"><img src="/test/christmas-market-style/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>크리스마스 마켓 취향 테스트</span><b aria-hidden="true">↗</b></a></aside>
 <div class="ad-container ad-bottom" aria-label="하단 광고"><ins class="adsbygoogle" style="display:block; min-height: 90px;" data-ad-client="ca-pub-6532882266109488" data-ad-slot="6135096954" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
 <div class="coupang-ad" aria-label="쿠팡 파트너스 광고">
 <script src="https://ads-partners.coupang.com/g.js"></script>

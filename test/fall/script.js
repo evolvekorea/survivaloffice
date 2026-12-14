@@ -350,7 +350,7 @@ document.addEventListener("DOMContentLoaded", () => {
         content: {
           title: "가을 타나봐 테스트 🍂",
           description: desc,
-          imageUrl: imageUrl || "https://www.survivaloffice.com/images/fallmain.png",
+          imageUrl: imageUrl || "https://survivaloffice.com/images/fallmain.png",
           link: { mobileWebUrl: pageUrl, webUrl: pageUrl }
         },
         buttons: [

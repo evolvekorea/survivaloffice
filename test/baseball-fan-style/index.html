@@ -9,7 +9,10 @@
 <!-- Google Adsense 코드 --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6532882266109488" crossorigin="anonymous"></script><meta name="google-adsense-account" content="ca-pub-6532882266109488">
 <!-- Google Analytics 코드 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-83W9F71F10"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-83W9F71F10');</script><meta property="og:image" content="https://survivaloffice.com/test/baseball-fan-style/cover.webp"><meta property="og:image:alt" content="응원봉을 든 사람, 기록을 적는 사람, 간식을 먹는 사람, 모자를 쥔 사람이 있는 야구장 관중석"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="800"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="style.css">
 <script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.4/kakao.min.js" integrity="sha384-BGX7Wb16GmRFagri4bLJV2DgipVZaU2AI812GZtHtHzzDQJnfHasDXN5houxv45w" crossorigin="anonymous"></script>
-<script type="module" src="quiz.mjs"></script>
+<script type="module" src="quiz.mjs?discovery=1"></script>
+<link rel="icon" type="image/png" href="/site-icon.png">
+<link rel="stylesheet" href="/test/discovery.css">
+<script defer src="/test/discovery.js"></script>
 </head><body>
 <nav aria-label="사이트 메뉴"><a href="/">서바이벌 오피스</a><a href="/test/" aria-current="true">테스트</a><a href="/rest/">미니게임</a></nav>
 <main>
@@ -18,8 +21,10 @@
 <img class="cover" src="cover.webp" width="1200" height="800" fetchpriority="high" alt="응원봉을 든 사람, 기록을 적는 사람, 간식을 먹는 사람, 모자를 쥔 사람이 있는 야구장 관중석">
 <div class="content">
 <h1>야구 응원 <em>스타일 테스트</em></h1>
+<p class="so-first">처음 간 야구장에서 자리를 잡았다. 어디에 눈이 갈까?</p>
 <button id="begin" class="primary">내 응원 스타일 알아보기 <span aria-hidden="true">↗</span></button>
 <small>8문항 · 약 1분 · 4가지 응원 유형</small></div>
+<details class="so-preview"><summary>결과 유형 4개 미리 보기</summary><ul><li><strong>응원석 박자 대장</strong><p>첫 응원가가 나오면 몸이 먼저 반응해요. 응원봉을 들고 옆 사람과 박자를 맞추다 보면 낯선 관중도 잠깐 같은 편처럼 느껴져요. 연속 삼진 뒤에 나온 안타 하나에도 가장 먼저 박수를 보내는 타입이에요.</p></li><li><strong>한 줄 더 적는 기록파</strong><p>홈런만큼 그전에 이어진 볼넷과 진루가 기억나요. 타순이 한 바퀴 돌면 같은 타자가 첫 타석과 어떻게 달라졌는지도 궁금해요. 다음 날 어제 경기 이야기를 할 때 몇 회에 흐름이 바뀌었는지 짚어주는 타입이에요.</p></li><li><strong>간식 돌리는 직관 메이트</strong><p>경기가 있는 날에는 누구와 갈지가 먼저 떠올라요. 옆자리 친구와 간식을 나눠 먹고, 친구가 놓친 장면에 ‘방금 엄청 잘 잡았어’라고 한마디 건네요. 점수는 잊어도 같이 웃었던 순간은 오래 기억하는 타입이에요.</p></li><li><strong>9회말 몰입파</strong><p>한 점 차에 주자가 나가면 자연스럽게 말수가 줄어요. 타자만 보는 대신 주자가 다음 베이스로 움직이는지, 수비가 한 발씩 어디로 가는지 눈에 들어와요. 마지막 아웃카운트가 올라갈 때까지 흐름을 놓치고 싶지 않은 타입이에요.</p></li></ul></details>
 </section>
 <section id="quiz" class="panel content" hidden>
 <div class="quiz-top"><p id="scene" class="eyebrow"></p><p id="step" class="eyebrow"></p></div><progress id="progress" max="8" value="1" aria-label="질문 진행도"></progress>
@@ -35,6 +40,8 @@
 <textarea id="share-text" aria-label="복사할 결과" readonly hidden></textarea>
 <button id="restart" class="quiet">다시 해보기</button><a href="/test/">다른 테스트 보기 →</a>
 </section>
+<div class="so-tools" hidden></div>
+<aside class="so-related" aria-label="추천 테스트"><h2>이어서 해볼 테스트</h2><a href="/test/dance-style/"><img src="/test/dance-style/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>춤 성향 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/cosplay-style/"><img src="/test/cosplay-style/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>코스프레 성향 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/winter-sports-style/"><img src="/test/winter-sports-style/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>겨울 스포츠 성향 테스트</span><b aria-hidden="true">↗</b></a></aside>
 <div class="ad-container ad-bottom" aria-label="하단 광고"><ins class="adsbygoogle" style="display:block; min-height: 90px;" data-ad-client="ca-pub-6532882266109488" data-ad-slot="6135096954" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
 <div class="coupang-ad" aria-label="쿠팡 파트너스 광고">
 <script src="https://ads-partners.coupang.com/g.js"></script>

@@ -7,10 +7,8 @@
     content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
   />
   <link rel="canonical" href="https://survivaloffice.com/test/poorrich/">
-    <title>부자 vs 거지 테스트</title>
-  <meta name="description" content="성격으로 알아보는 부자 vs 거지 테스트" />
-  <meta name="keywords" content="부자 테스트, 거지 테스트, 경제 성향 테스트, 시바견 테스트, 성격 테스트, 서바이벌오피스, 테스트, 심리테스트" />
-
+    <title>부자 vs 거지 테스트 · 나의 소비 습관은? | 서바이벌 오피스</title>
+  <meta name="description" content="월급날, 보너스, 쇼핑 앞에서 나는 어떤 선택을 할까요? 10문항으로 알아보는 부자 거지 테스트에서 저축과 소비 습관을 살펴보고 친구와 결과를 비교해 보세요.">
   <!-- Google Adsense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6532882266109488" crossorigin="anonymous"></script>
   <meta name="google-adsense-account" content="ca-pub-6532882266109488" />
@@ -25,8 +23,8 @@
   </script>
 
   <!-- Open Graph -->
-  <meta property="og:title" content="부자 vs 거지 테스트" />
-  <meta property="og:description" content="성격으로 알아보는 부자 vs 거지 테스트" />
+  <meta property="og:title" content="부자 vs 거지 테스트 · 나의 소비 습관은?">
+  <meta property="og:description" content="월급날, 보너스, 쇼핑 앞에서 나는 어떤 선택을 할까요? 10문항으로 알아보는 부자 거지 테스트에서 저축과 소비 습관을 살펴보고 친구와 결과를 비교해 보세요.">
   <meta property="og:url" content="https://survivaloffice.com/test/poorrich/" />
   <meta property="og:image" content="https://survivaloffice.com/images/poorrich.png" />
   <meta property="og:type" content="website" />
@@ -48,13 +46,17 @@
 
   <!-- CSS -->
   <link rel="stylesheet" href="style.css" />
+<meta property="og:image:alt" content="부자 vs 거지 테스트 · 나의 소비 습관은?">
+<link rel="icon" type="image/png" href="/site-icon.png">
+<link rel="stylesheet" href="/test/discovery.css">
+<script defer src="/test/discovery.js"></script>
 </head>
 
 <body oncontextmenu="return false">
   <!-- 상단 내비 -->
   <nav>
     <ul>
-      <li><a href="/">Home</a></li>
+      <li><a href="/">홈</a></li>
       <li><a href="/rest/">미니게임</a></li>
       <li><a href="/test/">테스트</a></li>
         <li><a href="/work/">생존키트</a></li>
@@ -72,7 +74,9 @@
       data-full-width-responsive="true"></ins>
   </div>
 
-  <div id="app">
+  <h1 class="so-title">부자 vs 거지 테스트</h1>
+<p class="so-first">월급날이 되면 나는?</p>
+<div id="app">
     <!-- 1) 시작 화면 -->
     <section id="start-screen" class="screen active" aria-label="시작 화면">
       <img
@@ -107,6 +111,7 @@
         <button id="choice-c" class="choice-btn" data-type="INFP"></button>
         <button id="choice-d" class="choice-btn" data-type="ISFP"></button>
       </div>
+    <button type="button" id="so-back" disabled>← 이전 질문</button>
     </section>
 
     <!-- 4) 결과 화면 (이미지 카드) -->
@@ -117,15 +122,17 @@
 
   <!-- 하단 액션 -->
   <div id="bottom-actions" style="display:none;">
-    <button id="share-kakao" class="secondary">공유하기</button>
+    <button id="share-kakao" class="secondary">카카오톡 공유하기</button>
     <button id="restart-btn" class="secondary">다시하기</button>
-    <button id="other-test-btn" class="ghost" onclick="location.href='https://survivaloffice.com/test'">
+    <button id="other-test-btn" class="ghost" onclick="location.href='/test/'">
       다른 테스트 하기
     </button>
   </div>
 
   <!-- 하단 광고 -->
-  <div class="footer-ad-container">
+  <div class="so-tools" hidden></div>
+<details class="so-preview"><summary>결과 유형 미리 보기</summary><ul><li data-bucket="ENTJ"><strong>공격적 투자형</strong><p>새로운 기회가 보이면 일단 해보는 편이에요. 중요한 결정일수록 하루 뒤에 한 번 더 생각해 보세요.</p></li><li data-bucket="ESTJ"><strong>안정적 저축형</strong><p>계획한 금액을 차곡차곡 모을 때 뿌듯해요. 기다리던 즐거움을 누릴 날도 달력에 표시해 두세요.</p></li><li data-bucket="INFP"><strong>낭만적 소비형</strong><p>내게 의미 있는 경험에는 지갑을 여는 편이에요. 지난달 가장 기억에 남은 소비를 꼽아 보세요.</p></li><li data-bucket="ISFP"><strong>즉흥 소비형</strong><p>지금 누릴 수 있는 즐거움을 잘 찾아내요. 충동적으로 사고 싶은 물건은 일단 장바구니에 하루만 두세요.</p></li></ul></details><aside class="so-related" aria-label="추천 테스트"><h2>이어서 해볼 테스트</h2><a href="/test/shopping-style/"><img src="/test/shopping-style/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>쇼핑 성향 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/jumggon/"><img src="/images/jumggon1.png" loading="lazy" decoding="async" width="58" height="48" alt=""><span>젊꼰 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/candy/"><img src="/images/test001.png" loading="lazy" decoding="async" width="58" height="48" alt=""><span>캔디 성격 테스트</span><b aria-hidden="true">↗</b></a></aside>
+<div class="footer-ad-container">
     <ins class="adsbygoogle"
       style="display:block"
       data-ad-client="ca-pub-6532882266109488"
@@ -135,7 +142,7 @@
   </div>
 
   <!-- 스크립트 -->
-  <script type="module" src="script.js"></script>
+  <script type="module" src="script.js?v=20261214"></script>
   <script>
     document.addEventListener("contextmenu", e => e.preventDefault());
         document.addEventListener("DOMContentLoaded", () => {
@@ -158,7 +165,7 @@
 
   <script src="https://ads-partners.coupang.com/g.js"></script>
   <script>
-    new PartnersCoupang.G({ id: 810614, trackingCode: "AF4453761", subId: null, template: "carousel", width: "360", height: "100" });
+    if (window.PartnersCoupang?.G) new PartnersCoupang.G({ id: 810614, trackingCode: "AF4453761", subId: null, template: "carousel", width: String(Math.min(360, document.documentElement.clientWidth)), height: "100" });
   </script>
 </body>
 </html>

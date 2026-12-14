@@ -41,9 +41,9 @@ document.addEventListener("DOMContentLoaded", () => {
   // ✅ 결과 이미지 (프리로드 대상)
   // =========================
   const RESULT_IMAGES = {
-    normal: "https://www.survivaloffice.com/images/jumggon2.png",
-    kkon:   "https://www.survivaloffice.com/images/jumggon3.png",
-    mz:     "https://www.survivaloffice.com/images/jumggon4.png"
+    normal: "https://survivaloffice.com/images/jumggon2.png",
+    kkon:   "https://survivaloffice.com/images/jumggon3.png",
+    mz:     "https://survivaloffice.com/images/jumggon4.png"
   };
 
   // ✅ 프리로드
@@ -158,6 +158,17 @@ document.addEventListener("DOMContentLoaded", () => {
   ];
 
   const totalQuestions = questions.length;
+  const scoreHistory = [];
+  const back = document.getElementById('so-back');
+  back.addEventListener('click', () => {
+    if (!currentIndex) return;
+    const last = scoreHistory.pop();
+    normalScore = last.normalScore;
+    kkonScore = last.kkonScore;
+    mzScore = last.mzScore;
+    currentIndex--;
+    showQuestion();
+  });
 
   function updateProgress() {
     const current = Math.min(currentIndex + 1, totalQuestions);
@@ -175,6 +186,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   function showQuestion() {
+    back.disabled = !currentIndex;
     const q = questions[currentIndex];
     if (!q) return;
 
@@ -195,6 +207,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const type   = btn.dataset.type || "normal";
       const weight = parseInt(btn.dataset.weight || "1", 10);
 
+      scoreHistory.push({normalScore, kkonScore, mzScore});
       if (type === "normal") normalScore += weight;
       else if (type === "kkon") kkonScore += weight;
       else mzScore += weight;
@@ -226,6 +239,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const cached = preloadedImages[url];
     resultImage.src = (cached && cached.complete) ? cached.src : url;
     const altMap = { normal: "정상 결과", kkon: "젊은 꼰대 결과", mz: "MZ 결과" };
+    resultImage.dataset.bucket = bucket;
     resultImage.alt = altMap[bucket] || "결과 이미지";
 
     bottomActions.style.display = 'flex';
@@ -262,25 +276,25 @@ document.addEventListener("DOMContentLoaded", () => {
     }
     const finalImage = imageUrl && imageUrl.length > 0
       ? imageUrl
-      : "https://www.survivaloffice.com/images/jumggon1.png";
+      : "https://survivaloffice.com/images/jumggon1.png";
 
     Kakao.Link.sendDefault({
       objectType: "feed",
       content: {
         title: "젊꼰 테스트",
-        description: "회사생활 밈으로 알아보는 젊은 꼰대 지수 😎",
+        description: "내 결과는 " + document.querySelector('[data-bucket="' + resultImage.dataset.bucket + '"] strong').textContent + "! 친구의 결과도 궁금해요.",
         imageUrl: finalImage,
         link: {
-          mobileWebUrl: "https://www.survivaloffice.com/test/jumggon",
-          webUrl:       "https://www.survivaloffice.com/test/jumggon"
+          mobileWebUrl: "https://survivaloffice.com/test/jumggon/",
+          webUrl:       "https://survivaloffice.com/test/jumggon/"
         }
       },
       buttons: [
         {
           title: "테스트 하러 가기",
           link: {
-            mobileWebUrl: "https://www.survivaloffice.com/test/jumggon",
-            webUrl:       "https://www.survivaloffice.com/test/jumggon"
+            mobileWebUrl: "https://survivaloffice.com/test/jumggon/",
+            webUrl:       "https://survivaloffice.com/test/jumggon/"
           }
         }
       ]
@@ -289,6 +303,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // ---------- 다시하기 ----------
   function resetTest() {
+    scoreHistory.length = 0;
     currentIndex = 0;
     normalScore  = 0;
     kkonScore    = 0;

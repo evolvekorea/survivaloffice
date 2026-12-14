@@ -181,9 +181,9 @@ function showResult() {
 
   // 임시 이미지 3종(원하는 URL로 교체 가능)
   const resultImages = {
-    normal:   "https://www.survivaloffice.com/images/psycho1.png",
-    suspect:  "https://www.survivaloffice.com/images/psycho2.png",
-    psycho:   "https://www.survivaloffice.com/images/psycho3.png"
+    normal:   "https://survivaloffice.com/images/psycho1.png",
+    suspect:  "https://survivaloffice.com/images/psycho2.png",
+    psycho:   "https://survivaloffice.com/images/psycho3.png"
   };
 
   let bucket = "normal";
@@ -239,7 +239,7 @@ function shareKakao(imageUrl) {
   // 결과 이미지가 없으면 기본 이미지로
   const finalImage = imageUrl && imageUrl.length > 0
     ? imageUrl
-    : "https://www.survivaloffice.com/images/psychopath.png";
+    : "https://survivaloffice.com/images/psychopath.png";
 
   Kakao.Link.sendDefault({
     objectType: "feed",
@@ -248,16 +248,16 @@ function shareKakao(imageUrl) {
       description: "재미로 보는 싸이코패스 테스트",
       imageUrl: finalImage, // ✅ 최종 결과 이미지로!
       link: {
-        mobileWebUrl: "https://www.survivaloffice.com/test/psychopath",
-        webUrl: "https://www.survivaloffice.com/test/psychopath"
+        mobileWebUrl: "https://survivaloffice.com/test/psychopath/",
+        webUrl: "https://survivaloffice.com/test/psychopath/"
       }
     },
     buttons: [
       {
         title: "테스트 하러 가기",
         link: {
-          mobileWebUrl: "https://www.survivaloffice.com/test/psychopath",
-          webUrl: "https://www.survivaloffice.com/test/psychopath"
+          mobileWebUrl: "https://survivaloffice.com/test/psychopath/",
+          webUrl: "https://survivaloffice.com/test/psychopath/"
         }
       }
     ]

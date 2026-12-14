@@ -117,7 +117,7 @@ nav ul li a:hover { background: #f2f6ff; color: #0b67c6; }
 ========================= */
 /* 배경 이미지는 CSS로 고정 (경로는 실제 존재 파일) */
 #start-screen {
-  background: url("https://www.survivaloffice.com/images/jumggon.png") center/cover no-repeat;
+  background: url("/images/jumggon.png") center/cover no-repeat;
 }
 
 /* 기존 <img class="background-img">는 완전 숨김(간섭 차단) */

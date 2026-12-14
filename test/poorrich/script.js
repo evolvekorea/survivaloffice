@@ -31,10 +31,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // 결과 이미지
   const RESULT_IMAGES = {
-    ENTJ: "https://www.survivaloffice.com/images/poorrich4.png",
-    ESTJ: "https://www.survivaloffice.com/images/poorrich3.png",
-    INFP: "https://www.survivaloffice.com/images/poorrich2.png",
-    ISFP: "https://www.survivaloffice.com/images/poorrich1.png"
+    ENTJ: "https://survivaloffice.com/images/poorrich4.png",
+    ESTJ: "https://survivaloffice.com/images/poorrich3.png",
+    INFP: "https://survivaloffice.com/images/poorrich2.png",
+    ISFP: "https://survivaloffice.com/images/poorrich1.png"
   };
 
   // 0.1~0.4 미세 가중치(ε) 패턴을 회전 적용해 동점 방지
@@ -141,13 +141,24 @@ document.addEventListener("DOMContentLoaded", () => {
     if (progressCount) progressCount.textContent = `${current} / ${totalQuestions}`;
   }
 
+  const back = document.getElementById("so-back");
+  back.addEventListener("click", () => {
+    if (!currentIndex) return;
+    const pick = selections.pop();
+    scores[pick.type] = pick.previous;
+    currentIndex--;
+    showQuestion();
+    back.disabled = !currentIndex;
+  });
   startBtn.addEventListener("click", () => {
+    back.disabled = true;
     startScreen.classList.remove("active");
     quizScreen.classList.add("active");
     showQuestion();
   });
 
   function showQuestion() {
+    if (currentIndex > 0) document.getElementById("so-back").disabled = false;
     const q = questions[currentIndex];
     if (!q) return;
     updateProgress();
@@ -170,8 +181,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
       const eps = epsFor(currentIndex, type); // 0.1~0.4
       const add = 1 + eps;                    // 기본 1점 + ε
+      const previous = scores[type];
       scores[type] += add;
-      selections.push({ q: currentIndex + 1, type, scoreAdded: add });
+      selections.push({ q: currentIndex + 1, type, previous, scoreAdded: add });
 
       currentIndex++;
       if (currentIndex < totalQuestions) {
@@ -218,6 +230,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const url = RESULT_IMAGES[finalType];
     resultImage.src = url;
+    resultImage.dataset.bucket = finalType;
     resultImage.alt = finalType + " 결과";
   }
 
@@ -248,24 +261,24 @@ document.addEventListener("DOMContentLoaded", () => {
       alert("⚠️ 카카오톡 공유 기능을 사용할 수 없습니다.");
       return;
     }
-    const finalImage = imageUrl || "https://www.survivaloffice.com/images/poorrich.png";
+    const finalImage = imageUrl || "https://survivaloffice.com/images/poorrich.png";
     Kakao.Link.sendDefault({
       objectType: "feed",
       content: {
         title: "부자 vs 거지 테스트",
-        description: "성격으로 알아보는 부자 vs 거지 테스트",
+        description: "내 결과는 " + document.querySelector('[data-bucket="' + resultImage.dataset.bucket + '"] strong').textContent + "! 친구의 결과도 궁금해요.",
         imageUrl: finalImage,
         link: {
-          mobileWebUrl: "https://www.survivaloffice.com/test/poorrich",
-          webUrl: "https://www.survivaloffice.com/test/poorrich"
+          mobileWebUrl: "https://survivaloffice.com/test/poorrich/",
+          webUrl: "https://survivaloffice.com/test/poorrich/"
         }
       },
       buttons: [
         {
           title: "테스트 하러 가기",
           link: {
-            mobileWebUrl: "https://www.survivaloffice.com/test/poorrich",
-            webUrl: "https://www.survivaloffice.com/test/poorrich"
+            mobileWebUrl: "https://survivaloffice.com/test/poorrich/",
+            webUrl: "https://survivaloffice.com/test/poorrich/"
           }
         }
       ]

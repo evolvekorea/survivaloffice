@@ -1,10 +1,10 @@
 # Survival Office Project Instructions
 
-## Commit and push confirmation
+## Commit and push
 
-- After completing requested changes and verification, do not commit or push automatically.
-- Summarize the completed changes and checks, then ask the user: `커밋하고 푸시할까요?`
-- Commit and push only after the user explicitly approves.
+- For requested changes to Survival Office, commit and push to origin/main after verification without asking for confirmation, unless the user requests otherwise.
+- Include only the requested changes. Preserve unrelated local work and use a normal, non-force push.
+- Report the commit and deployment status. If verification fails or a conflict prevents a safe push, report the blocker.
 
 ## New HTML page requirements
 

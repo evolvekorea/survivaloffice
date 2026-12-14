@@ -2,12 +2,10 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=360, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="canonical" href="https://survivaloffice.com/test/candy/">
-    <title>캔디 성격 테스트</title>
-  <meta name="description" content="캔디 성격 테스트" />
-  <meta name="keywords" content="서바이벌오피스,성격테스트,캔디,캔디성격테스트,캔디성격테스트결과,연애테스트,연애mbti,연애성격테스트,심리테스트,mbti테스트" />
-
+    <title>캔디 성격 테스트 · 나와 닮은 사탕 찾기 | 서바이벌 오피스</title>
+  <meta name="description" content="친구와 길을 걸을 때부터 약속을 잡을 때까지, 두 가지 선택지 중 나다운 답을 골라 보세요. 내 성격과 닮은 캔디를 찾아 친구와 비교해 보세요.">
   <!-- Google Adsense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6532882266109488" crossorigin="anonymous"></script>
   <meta name="google-adsense-account" content="ca-pub-6532882266109488" />
@@ -22,8 +20,8 @@
   </script>
 
   <!-- Open Graph -->
-  <meta property="og:title" content="캔디 성격 테스트" />
-  <meta property="og:description" content="캔디 성격 테스트" />
+  <meta property="og:title" content="캔디 성격 테스트 · 나와 닮은 사탕 찾기">
+  <meta property="og:description" content="친구와 길을 걸을 때부터 약속을 잡을 때까지, 두 가지 선택지 중 나다운 답을 골라 보세요. 내 성격과 닮은 캔디를 찾아 친구와 비교해 보세요.">
   <meta property="og:url" content="https://survivaloffice.com/test/candy/" />
   <meta property="og:image" content="https://survivaloffice.com/images/test001.png" />
   <meta property="og:type" content="website" />
@@ -33,13 +31,18 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css" crossorigin="anonymous">
 
   <link rel="stylesheet" href="style.css" />
+<meta property="og:image:alt" content="캔디 성격 테스트 · 나와 닮은 사탕 찾기">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/site-icon.png">
+<link rel="stylesheet" href="/test/discovery.css">
+<script defer src="/test/discovery.js"></script>
 </head>
 
 <body class="page" oncontextmenu="return false">
   <!-- 상단 네비 -->
   <nav class="top-nav">
     <ul>
-      <li><a href="/">Home</a></li>
+      <li><a href="/">홈</a></li>
       <li><a href="/rest/">미니게임</a></li>
       <li><a href="/test/">테스트</a></li>
         <li><a href="/work/">생존키트</a></li>
@@ -58,10 +61,12 @@
   </div>
 
 
-  <main class="container candy">
+  <h1 class="so-title">캔디 성격 테스트</h1>
+<main class="container candy">
     <!-- 시작화면 -->
     <article class="start">
-      <img id="img_main" class="mt-3" src="https://survivaloffice.com/images/img_main001.png" alt="시작 이미지">
+      <p class="so-first">친구가 “편의점 보이면 들르자”라고 하면, 나는 뭐라고 답할까?</p>
+      <img id="img_main" class="mt-3" src="https://survivaloffice.com/images/img_main001.png" alt="알록달록한 사탕 열여섯 가지가 담긴 캔디 성격 테스트">
       <!-- ✅ 카운터가 찾는 id="start-btn" 반드시 필요 -->
       <button id="start-btn" type="button" class="candy-btn candy-btn-start mt-3" onclick="start();">
         테스트 시작하기
@@ -70,6 +75,7 @@
 
     <!-- 문제화면 -->
     <article class="question">
+      <span id="candy-count"></span>
       <div class="progress mt-4">
         <div class="progress-bar" role="progressbar" style="width: calc(100/12*1%)" aria-valuemin="0" aria-valuemax="100"></div>
       </div>
@@ -90,7 +96,7 @@
         카카오톡 공유하기
       </button>
 
-      <button type="button" class="candy-btn candy-btn-b mt-3" onclick="location.href='index.html'">
+      <button type="button" class="candy-btn candy-btn-b mt-3" onclick="location.href='/test/candy/'">
         다시 해보기
       </button>
       <button type="button" class="candy-btn candy-btn-a mt-3" onclick="location.href='/'">
@@ -107,7 +113,9 @@
   </main>
 
   <!-- 하단 광고 -->
-  <div class="footer-ad-container">
+  <div class="so-tools" hidden></div>
+<aside class="so-related" aria-label="추천 테스트"><h2>이어서 해볼 테스트</h2><a href="/test/strawberry-dessert/"><img src="/test/strawberry-dessert/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>딸기 디저트 취향 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/character-personality/"><img src="/test/character-personality/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>캐릭터 성격 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/leaf-color/"><img src="/images/leaf-color/leaf-color-main.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>단풍색 성격 테스트</span><b aria-hidden="true">↗</b></a></aside>
+<div class="footer-ad-container">
     <ins class="adsbygoogle" style="display:block"
          data-ad-client="ca-pub-6532882266109488"
          data-ad-slot="6135096954"
@@ -117,14 +125,12 @@
 
   <p class="sr-only">쿠팡 광고</p>
 
-  <!-- jQuery/Bootstrap JS (네 기존 로직 유지) -->
-  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+
 
   <!-- 쿠팡 SDK (아래 carousel 쓰는 경우만 유지) -->
   <script src="https://ads-partners.coupang.com/g.js"></script>
   <script>
-    new PartnersCoupang.G({ id: 810614, trackingCode: "AF4453761", subId: null, template: "carousel", width: "360", height: "100" });
+    if (window.PartnersCoupang?.G) new PartnersCoupang.G({ id: 810614, trackingCode: "AF4453761", subId: null, template: "carousel", width: String(Math.min(360, document.documentElement.clientWidth)), height: "100" });
   </script>
 
   <!-- 애드센스 push -->
@@ -181,45 +187,48 @@
     };
 
     function start(){
-      $(".start").hide();
-      $(".question").show();
+      document.querySelector(".start").style.display = "none";
+      document.querySelector(".question").style.display = "block";
       next();
     }
 
-    $("#A").click(function(){
-      var type = $("#type").val();
-      var preValue = $("#"+type).val();
-      $("#"+type).val(parseInt(preValue)+1);
+    document.getElementById("A").addEventListener("click",function(){
+      var type = document.getElementById("type").value;
+      var preValue = document.getElementById(type).value;
+      document.getElementById(type).value = Number(preValue)+1;
       next();
     });
 
-    $("#B").click(function(){
+    document.getElementById("B").addEventListener("click",function(){
       next();
     });
 
     function next(){
       if(num === 13){
-        $(".question").hide();
-        $(".result").show();
+        document.querySelector(".question").style.display = "none";
+        document.querySelector(".result").style.display = "block";
 
         var mbti = "";
-        ($("#EI").val() < 2) ? mbti += "I" : mbti += "E";
-        ($("#SN").val() < 2) ? mbti += "N" : mbti += "S";
-        ($("#TF").val() < 2) ? mbti += "T" : mbti += "F";
-        ($("#JP").val() < 2) ? mbti += "J" : mbti += "P";
+        (document.getElementById("EI").value < 2) ? mbti += "I" : mbti += "E";
+        (document.getElementById("SN").value < 2) ? mbti += "N" : mbti += "S";
+        (document.getElementById("TF").value < 2) ? mbti += "T" : mbti += "F";
+        (document.getElementById("JP").value < 2) ? mbti += "J" : mbti += "P";
 
         const imgUrl = result[mbti]?.img || "https://survivaloffice.com/images/test001.png";
-        $("#img").attr("src", imgUrl);
+        document.getElementById("img").src = imgUrl;
+        document.getElementById("img").alt = mbti + " 캔디 성격 테스트 결과";
 
         // ✅ 카카오 공유용 저장
         window.currentResultImageUrl = imgUrl;
         window.currentMbti = mbti;
       } else {
-        $(".progress-bar").attr("style", "width: calc(100/12*" + num + "%)");
-        $("#title").html(q[num]["title"]);
-        $("#type").val(q[num]["type"]);
-        $("#A").html(q[num]["A"]);
-        $("#B").html(q[num]["B"]);
+        document.getElementById("candy-count").textContent = num+" / 12";
+        document.querySelector(".progress-bar").style.width = (100*num/12)+"%";
+        document.querySelector(".progress-bar").setAttribute("aria-valuenow", Math.round(100*num/12));
+        document.getElementById("title").innerHTML = q[num]["title"].replaceAll("<br><br>", "<br>");
+        document.getElementById("type").value = q[num].type;
+        document.getElementById("A").innerHTML = q[num]["A"].replaceAll("<br><br>", "<br>");
+        document.getElementById("B").innerHTML = q[num]["B"].replaceAll("<br><br>", "<br>");
         num++;
       }
     }
@@ -255,7 +264,7 @@
 
           const imgUrl = window.currentResultImageUrl || "https://survivaloffice.com/images/test001.png";
           const mbti = window.currentMbti || "";
-          const shareUrl = "https://survivaloffice.com/test/candy";
+          const shareUrl = "https://survivaloffice.com/test/candy/";
 
           Kakao.Share.sendDefault({
             objectType: "feed",

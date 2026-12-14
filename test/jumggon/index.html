@@ -4,10 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <link rel="canonical" href="https://survivaloffice.com/test/jumggon/">
-    <title>젊꼰 테스트</title>
-  <meta name="description" content="젊은 꼰대 테스트 - 회사생활 밈으로 보는 젊은 꼰대 지수">
-  <meta name="keywords" content="꼰대, 꼰대테스트, 젊꼰, 젊꼰테스트, 성격 테스트, 성격테스트, 심리 테스트, 심리테스트, MBTI, 서바이벌오피스">
-
+    <title>젊꼰 테스트 · 나도 혹시 젊은 꼰대일까? | 서바이벌 오피스</title>
+  <meta name="description" content="정시 출근과 칼퇴, 회식 거절까지. 직장 생활 속 10가지 상황에서 내 반응을 골라 젊은 꼰대 성향과 동료와의 대화 습관을 확인해 보세요.">
   <!-- Google Adsense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6532882266109488" crossorigin="anonymous"></script>
   <meta name="google-adsense-account" content="ca-pub-6532882266109488">
@@ -22,8 +20,8 @@
   </script>
 
   <!-- Open Graph -->
-  <meta property="og:title" content="젊꼰 테스트" />
-  <meta property="og:description" content="회사생활 밈으로 알아보는 젊은 꼰대 지수" />
+  <meta property="og:title" content="젊꼰 테스트 · 나도 혹시 젊은 꼰대일까?">
+  <meta property="og:description" content="정시 출근과 칼퇴, 회식 거절까지. 직장 생활 속 10가지 상황에서 내 반응을 골라 젊은 꼰대 성향과 동료와의 대화 습관을 확인해 보세요.">
   <meta property="og:url" content="https://survivaloffice.com/test/jumggon/" />
   <meta property="og:image" content="https://survivaloffice.com/images/jumggon1.png" />
   <meta property="og:type" content="website" />
@@ -44,13 +42,17 @@
   <link rel="stylesheet" href="style.css">
   <!-- (선택) 파비콘 -->
   <!-- <link rel="icon" href="/favicon.ico"> -->
+<meta property="og:image:alt" content="젊꼰 테스트 · 나도 혹시 젊은 꼰대일까?">
+<link rel="icon" type="image/png" href="/site-icon.png">
+<link rel="stylesheet" href="/test/discovery.css">
+<script defer src="/test/discovery.js"></script>
 </head>
 
 <body oncontextmenu="return false">
 
   <nav>
     <ul>
-      <li><a href="/">Home</a></li>
+      <li><a href="/">홈</a></li>
       <li><a href="/rest/">미니게임</a></li>
       <li><a href="/test/">테스트</a></li>
         <li><a href="/work/">생존키트</a></li>
@@ -68,7 +70,9 @@
       data-full-width-responsive="true"></ins>
   </div>
 
-  <div id="app">
+  <h1 class="so-title">젊꼰 테스트</h1>
+<p class="so-first">신입이 9시 정각에 출근했다.</p>
+<div id="app">
     <!-- 1. 시작 화면 -->
     <div id="start-screen" class="screen active">
       <img src="https://survivaloffice.com/images/jumggon.png" alt="" class="background-img" />
@@ -97,6 +101,7 @@
         <button id="choice-b" class="choice-btn"></button>
         <button id="choice-c" class="choice-btn"></button>
       </div>
+    <button type="button" id="so-back" disabled>← 이전 질문</button>
     </div>
 
     <!-- 3. 결과 화면 -->
@@ -107,15 +112,17 @@
 
   <!-- 하단 액션 -->
   <div id="bottom-actions" style="display: none;">
-    <button id="share-kakao">공유하기</button>
+    <button id="share-kakao">카카오톡 공유하기</button>
     <button id="restart-btn">다시하기</button>
-    <button id="other-test-btn" onclick="location.href='https://survivaloffice.com/test'">
+    <button id="other-test-btn" onclick="location.href='/test/'">
     다른 테스트 하기
     </button>
   </div>
 
   <!-- 하단 광고 -->
-  <div class="footer-ad-container">
+  <div class="so-tools" hidden></div>
+<details class="so-preview"><summary>결과 유형 미리 보기</summary><ul><li data-bucket="normal"><strong>균형을 찾는 동료</strong><p>팀의 약속과 개인의 사정을 함께 살펴요. 합의한 내용이 서로 같은지 한 번 더 확인해 보세요.</p></li><li data-bucket="kkon"><strong>젊은 꼰대</strong><p>내가 익힌 방식이 팀의 기준이라고 느낄 때가 있어요. 후배에게 먼저 어떤 방식이 편한지 물어보세요.</p></li><li data-bucket="mz"><strong>자율을 중시하는 동료</strong><p>각자의 시간과 선택을 존중하는 편이에요. 다른 사람과 연결된 업무는 예상 완료 시간도 알려 주세요.</p></li></ul></details><aside class="so-related" aria-label="추천 테스트"><h2>이어서 해볼 테스트</h2><a href="/test/1004hogu/"><img src="/images/1004hogu1.png" loading="lazy" decoding="async" width="58" height="48" alt=""><span>천사 vs 호구 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/commute-layer/"><img src="/test/commute-layer/cover-illustrated.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>출근길 옷차림 심리테스트</span><b aria-hidden="true">↗</b></a><a href="/test/poorrich/"><img src="/images/poorrich.png" loading="lazy" decoding="async" width="58" height="48" alt=""><span>부자 vs 거지 테스트</span><b aria-hidden="true">↗</b></a></aside>
+<div class="footer-ad-container">
     <ins class="adsbygoogle" style="display:block"
          data-ad-client="ca-pub-6532882266109488"
          data-ad-slot="6135096954"
@@ -124,7 +131,7 @@
   </div>
 
   <!-- 스크립트 -->
-  <script type="module" src="script.js"></script>
+  <script type="module" src="script.js?v=20261214"></script>
   <script>
     document.addEventListener("contextmenu", e => e.preventDefault());
         document.addEventListener("DOMContentLoaded", () => {
@@ -147,7 +154,7 @@
 
   <script src="https://ads-partners.coupang.com/g.js"></script>
   <script>
-    new PartnersCoupang.G({ id: 810614, trackingCode: "AF4453761", subId: null, template: "carousel", width: "360", height: "100" });
+    if (window.PartnersCoupang?.G) new PartnersCoupang.G({ id: 810614, trackingCode: "AF4453761", subId: null, template: "carousel", width: String(Math.min(360, document.documentElement.clientWidth)), height: "100" });
   </script>
 </body>
 </html>

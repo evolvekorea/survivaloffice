@@ -4,10 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <link rel="canonical" href="https://survivaloffice.com/test/egenteto/">
-    <title>애겐 vs 테토 테스트</title>
-    <meta name="description" content="에겐 vs 테토 테스트">
-    <meta name="keywords" content="에겐남, 에겐녀, 테토남, 테토녀, 에겐테토, 에겐 테스트, 테토 테스트, 심리테스트, MBTI">
-    
+    <title>에겐 vs 테토 테스트 · 내 성격은 어느 쪽일까? | 서바이벌 오피스</title>
+    <meta name="description" content="나는 에겐일까, 테토일까? 일상에서 나와 가장 가까운 행동을 고르고 내 성격 유형과 친구의 결과를 비교해 보세요.">
     <!-- Google Adsense 코드 -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6532882266109488"
     crossorigin="anonymous"></script>
@@ -23,8 +21,8 @@
     </script>
 
     <!-- Open Graph 메타태그 -->
-    <meta property="og:title" content="에겐 vs 테토 테스트" />
-    <meta property="og:description" content="에겐 vs 테토 테스트" />
+    <meta property="og:title" content="에겐 vs 테토 테스트 · 내 성격은 어느 쪽일까?">
+    <meta property="og:description" content="나는 에겐일까, 테토일까? 일상에서 나와 가장 가까운 행동을 고르고 내 성격 유형과 친구의 결과를 비교해 보세요.">
     <meta property="og:url" content="https://survivaloffice.com/test/egenteto/" />
     <meta property="og:image" content="https://survivaloffice.com/images/egenteto.png" />
     <meta property="og:type" content="website" />
@@ -32,13 +30,18 @@
 
     <!-- CSS 스타일시트 추가 -->
     <link rel="stylesheet" href="style.css">
-    </head>
+    <meta property="og:image:alt" content="에겐 vs 테토 테스트 · 내 성격은 어느 쪽일까?">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/site-icon.png">
+<link rel="stylesheet" href="/test/discovery.css">
+<script defer src="/test/discovery.js"></script>
+</head>
     
     <body oncontextmenu="return false">
 
         <nav>
             <ul>
-              <li><a href="/">Home</a></li>
+              <li><a href="/">홈</a></li>
               <li><a href="/rest/">미니게임</a></li>
               <li><a href="/test/">테스트</a></li>
         <li><a href="/work/">생존키트</a></li>
@@ -57,7 +60,9 @@
         </div>
 
 
-  <div id="app">
+  <h1 class="so-title">에겐 vs 테토 테스트</h1>
+<p class="so-first">힘들었다며 눈물을 보이는 친구, 나는 어떤 말부터 건넬까?</p>
+<div id="app">
 
     <!-- 1. 시작 화면 -->
     <div id="start-screen" class="screen active">
@@ -112,19 +117,21 @@
     <button id="restart-btn">
       다시하기
     </button>
-    <button id="other-test-btn" onclick="location.href='https://survivaloffice.com/test'">
+    <button id="other-test-btn" onclick="location.href='/test/'">
     다른 테스트 하기
     </button>
   </div>
 
 
   <!-- 하단 광고 -->
-  <div class="footer-ad-container">
+  <div class="so-tools" hidden></div>
+<aside class="so-related" aria-label="추천 테스트"><h2>이어서 해볼 테스트</h2><a href="/test/psychopath/"><img src="/images/psychopath1.png" loading="lazy" decoding="async" width="58" height="48" alt=""><span>싸이코패스 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/slave/"><img src="/images/slave1.png" loading="lazy" decoding="async" width="58" height="48" alt=""><span>조선시대 나의 이름(Feat. 노비)</span><b aria-hidden="true">↗</b></a><a href="/test/hsp/"><img src="/images/hsp1.png" loading="lazy" decoding="async" width="58" height="48" alt=""><span>나의 예민함 정도 테스트</span><b aria-hidden="true">↗</b></a></aside>
+<div class="footer-ad-container">
     <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6532882266109488" data-ad-slot="6135096954" data-ad-format="auto" data-full-width-responsive="true"></ins>
   </div>
 
   <!-- 스크립트 -->
-  <script type="module" src="script.js"></script>
+  <script type="module" src="script.js?v=20261214"></script>
   <script>
     document.addEventListener("contextmenu", e => e.preventDefault());
         document.addEventListener("DOMContentLoaded", () => {
@@ -148,7 +155,7 @@
 
   <script src="https://ads-partners.coupang.com/g.js"></script>
   <script>
-    new PartnersCoupang.G({ id: 810614, trackingCode: "AF4453761", subId: null, template: "carousel", width: "360", height: "100" });
+    if (window.PartnersCoupang?.G) new PartnersCoupang.G({ id: 810614, trackingCode: "AF4453761", subId: null, template: "carousel", width: String(Math.min(360, document.documentElement.clientWidth)), height: "100" });
   </script>
 </body>
 </html>

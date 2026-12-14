@@ -9,7 +9,10 @@
 <!-- Google Adsense 코드 --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6532882266109488" crossorigin="anonymous"></script><meta name="google-adsense-account" content="ca-pub-6532882266109488">
 <!-- Google Analytics 코드 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-83W9F71F10"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-83W9F71F10');</script><meta property="og:image" content="https://survivaloffice.com/test/reading-style/cover.webp"><meta property="og:image:alt" content="겨울 오후의 동네 서점에서 붉은색 조끼를 입은 사람이 책을 펼쳐 읽는 그림"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="800"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="style.css">
 <script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.4/kakao.min.js" integrity="sha384-BGX7Wb16GmRFagri4bLJV2DgipVZaU2AI812GZtHtHzzDQJnfHasDXN5houxv45w" crossorigin="anonymous"></script>
-<script type="module" src="quiz.mjs"></script>
+<script type="module" src="quiz.mjs?discovery=1"></script>
+<link rel="icon" type="image/png" href="/site-icon.png">
+<link rel="stylesheet" href="/test/discovery.css">
+<script defer src="/test/discovery.js"></script>
 </head><body>
 <nav aria-label="사이트 메뉴"><a href="/">서바이벌 오피스</a><a href="/test/" aria-current="true">테스트</a><a href="/rest/">미니게임</a></nav>
 <main>
@@ -18,8 +21,10 @@
 <img class="cover" src="cover.webp" width="1200" height="800" fetchpriority="high" alt="겨울 오후의 동네 서점에서 붉은색 조끼를 입은 사람이 책을 펼쳐 읽는 그림">
 <div class="content">
 <h1>독서 <em>성향 테스트</em></h1>
+<p class="so-first">낯선 책이 가지런히 놓인 테이블 앞이다. 어떤 책을 먼저 열어볼까?</p>
 <button id="begin" class="primary">내 독서 성향 알아보기 <span aria-hidden="true">↗</span></button>
 <small>8문항 · 약 1분 · 4가지 독서 유형</small></div>
+<details class="so-preview"><summary>결과 유형 4개 미리 보기</summary><ul><li><strong>한 장만 더 읽는 몰입파</strong><p>몇 장만 읽으려다 어느새 내려야 할 역에 도착해요. 인물이 내린 선택이 마음에 걸리면 책을 덮고 나서도 ‘그때 다른 말을 했다면?’ 하고 뒷이야기를 상상해요. 긴 책도 이야기에 들어가면 남은 쪽수가 덜 중요해져요.</p></li><li><strong>책갈피가 쌓이는 문장 수집가</strong><p>눈에 걸리는 문장을 만나면 읽는 속도가 느려져요. 비슷한 마음이어도 어떻게 말하느냐에 따라 전혀 다른 느낌이 드는 게 좋고, 앞뒤 문단보다 한 문장이 먼저 떠오를 때가 있어요.</p></li><li><strong>책에서 책으로 가는 질문 탐색가</strong><p>책을 읽다 ‘이건 왜 이렇게 됐지?’ 하는 순간이 재미있어요. 처음 보는 동네나 시대가 나오면 지도나 다른 책을 찾아보고, 잠깐 길을 벗어났다가 원래 문장으로 돌아오면 더 넓게 보이는 느낌을 좋아해요.</p></li><li><strong>책 덮고 연락하는 대화파</strong><p>인상 깊은 장면에서 ‘이건 누구한테 꼭 얘기하고 싶다’는 생각이 들어요. 같은 인물에 대해 친구와 의견이 다르면 어느 쪽이 맞는지 따지기보다, 왜 다르게 읽혔는지가 궁금해져요.</p></li></ul></details>
 </section>
 <section id="quiz" class="panel content" hidden>
 <div class="quiz-top"><p id="scene" class="eyebrow"></p><p id="step" class="eyebrow"></p></div><progress id="progress" max="8" value="1" aria-label="질문 진행도"></progress>
@@ -35,6 +40,8 @@
 <textarea id="share-text" aria-label="복사할 결과" readonly hidden></textarea>
 <button id="restart" class="quiet">다시 해보기</button><a href="/test/">다른 테스트 보기 →</a>
 </section>
+<div class="so-tools" hidden></div>
+<aside class="so-related" aria-label="추천 테스트"><h2>이어서 해볼 테스트</h2><a href="/test/gallery-style/"><img src="/test/gallery-style/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>전시회 취향 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/stargazing-style/"><img src="/test/stargazing-style/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>별 보기 성향 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/playlist-style/"><img src="/test/playlist-style/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>플레이리스트 취향 테스트</span><b aria-hidden="true">↗</b></a></aside>
 <div class="ad-container ad-bottom" aria-label="하단 광고"><ins class="adsbygoogle" style="display:block; min-height: 90px;" data-ad-client="ca-pub-6532882266109488" data-ad-slot="6135096954" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
 <div class="coupang-ad" aria-label="쿠팡 파트너스 광고">
 <script src="https://ads-partners.coupang.com/g.js"></script>

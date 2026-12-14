@@ -9,7 +9,10 @@
 <!-- Google Adsense 코드 --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6532882266109488" crossorigin="anonymous"></script><meta name="google-adsense-account" content="ca-pub-6532882266109488">
 <!-- Google Analytics 코드 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-83W9F71F10"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-83W9F71F10');</script><meta property="og:image" content="https://survivaloffice.com/test/gift-style/cover-illustrated.webp"><meta property="og:image:alt" content="사무실에서 선물을 주고받는 직장인 일러스트"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="853"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="style.css?v=1">
 <script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.4/kakao.min.js" integrity="sha384-BGX7Wb16GmRFagri4bLJV2DgipVZaU2AI812GZtHtHzzDQJnfHasDXN5houxv45w" crossorigin="anonymous"></script>
-<script type="module" src="quiz.mjs?v=1"></script>
+<script type="module" src="quiz.mjs?discovery=1&v=1"></script>
+<link rel="icon" type="image/png" href="/site-icon.png">
+<link rel="stylesheet" href="/test/discovery.css">
+<script defer src="/test/discovery.js"></script>
 </head><body>
 <nav aria-label="사이트 메뉴"><a href="/">서바이벌 오피스</a><a href="/test/" aria-current="true">테스트</a><a href="/rest/">미니게임</a></nav>
 <main>
@@ -18,8 +21,10 @@
 <img class="cover" src="cover-illustrated.webp" width="1280" height="853" fetchpriority="high" alt="작은 선물을 주고받는 두 직장인과 가을 사무실">
 <div class="content"><p class="eyebrow">GIFT ATELIER <span aria-hidden="true">✦</span> VOL. 02</p>
 <h1>선물 취향<br><em>심리테스트</em></h1>
+<p class="so-first">기념일에 동료에게 작은 선물을 고른다면?</p>
 <button id="begin" class="primary">내 선물 유형 알아보기 <span aria-hidden="true">↗</span></button>
 <small>8가지 상황 · 약 1분 · 4가지 선물 유형</small></div>
+<details class="so-preview"><summary>결과 유형 4개 미리 보기</summary><ul><li><strong>취향 수집가</strong><p>상대가 무심코 했던 말을 기억해 두었다가 선물에 담아요. 여러 사람에게 무난한 것보다 그 사람에게 꼭 맞는 하나를 찾는 시간이 즐거워요.</p></li><li><strong>다정한 나눔러</strong><p>같은 자리에서 웃으며 나눌 수 있는 선물을 좋아해요. 한 사람의 큰 감동만큼, 함께 있는 모두가 소외되지 않는 분위기를 중요하게 여겨요.</p></li><li><strong>반전 연출가</strong><p>포장을 열기 전의 궁금함과 뜻밖의 웃음을 선물해요. 물건의 쓰임뿐 아니라 건네는 순간의 이야기까지 함께 상상하는 편이에요.</p></li><li><strong>진심 기록가</strong><p>크고 화려한 선물보다 왜 이 사람에게 주고 싶은지를 먼저 생각해요. 짧은 메모나 함께한 기억이 선물의 온도를 높인다고 느껴요.</p></li></ul></details>
 </section>
 <section id="quiz" class="panel content" hidden>
 <div class="quiz-top"><p id="scene" class="eyebrow"></p><p id="step" class="eyebrow"></p></div><progress id="progress" max="8" value="1" aria-label="질문 진행도"></progress>
@@ -34,6 +39,8 @@
 <textarea id="share-text" aria-label="복사할 결과" readonly hidden></textarea>
 <button id="restart" class="quiet">다시 해보기</button><a href="/test/">다른 테스트 보기 →</a>
 </section>
+<div class="so-tools" hidden></div>
+<aside class="so-related" aria-label="추천 테스트"><h2>이어서 해볼 테스트</h2><a href="/test/christmas-market-style/"><img src="/test/christmas-market-style/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>크리스마스 마켓 취향 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/winter-travel/"><img src="/test/winter-travel/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>겨울 여행 스타일 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/shopping-style/"><img src="/test/shopping-style/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>쇼핑 성향 테스트</span><b aria-hidden="true">↗</b></a></aside>
 <div class="ad-container ad-bottom" aria-label="하단 광고"><ins class="adsbygoogle" style="display:block; min-height: 90px;" data-ad-client="ca-pub-6532882266109488" data-ad-slot="6135096954" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
 <div class="coupang-ad" aria-label="쿠팡 파트너스 광고">
 <script src="https://ads-partners.coupang.com/g.js"></script>

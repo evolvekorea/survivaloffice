@@ -9,7 +9,10 @@
 <!-- Google Adsense 코드 --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6532882266109488" crossorigin="anonymous"></script><meta name="google-adsense-account" content="ca-pub-6532882266109488">
 <!-- Google Analytics 코드 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-83W9F71F10"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-83W9F71F10');</script><meta property="og:image" content="https://survivaloffice.com/test/winter-sports-style/cover.webp"><meta property="og:image:alt" content="눈 덮인 겨울 공원에서 스키와 스케이트, 눈썰매를 즐기는 사람들"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="800"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="style.css">
 <script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.4/kakao.min.js" integrity="sha384-BGX7Wb16GmRFagri4bLJV2DgipVZaU2AI812GZtHtHzzDQJnfHasDXN5houxv45w" crossorigin="anonymous"></script>
-<script type="module" src="quiz.mjs"></script>
+<script type="module" src="quiz.mjs?discovery=1"></script>
+<link rel="icon" type="image/png" href="/site-icon.png">
+<link rel="stylesheet" href="/test/discovery.css">
+<script defer src="/test/discovery.js"></script>
 </head><body>
 <nav aria-label="사이트 메뉴"><a href="/">서바이벌 오피스</a><a href="/test/" aria-current="true">테스트</a><a href="/rest/">미니게임</a></nav>
 <main>
@@ -18,8 +21,10 @@
 <img class="cover" src="cover.webp" width="1200" height="800" fetchpriority="high" alt="눈 덮인 겨울 공원에서 스키와 스케이트, 눈썰매를 즐기는 사람들">
 <div class="content">
 <h1>겨울 스포츠 <em>성향 테스트</em></h1>
+<p class="so-first">토요일 아침에 눈이 왔다. 어디부터 찾아볼까?</p>
 <button id="begin" class="primary">나에게 맞는 겨울 운동 찾기 <span aria-hidden="true">↗</span></button>
 <small>8문항 · 약 1분 · 4가지 결과</small></div>
+<details class="so-preview"><summary>결과 유형 4개 미리 보기</summary><ul><li><strong>한 턴씩 다듬는 스키파</strong><p>처음 탄 날에도 ‘한 번은 내가 원하는 곳에서 멈췄다’ 같은 작은 진전이 오래 기억에 남아요. 같은 코스를 다시 탔을 때 어제보다 덜 긴장하고 내려오면, 그게 당신에게는 새 코스를 탄 것만큼 재미있어요.</p></li><li><strong>새 감각을 찾는 스노보드파</strong><p>새 장비를 신는 순간부터 궁금한 게 생겨요. 같은 경사에서도 몸의 방향이나 속도가 달라질 때 느낌이 바뀌는 게 좋아서, 한 동작을 여러 방식으로 시도하는 재미에 빠지는 편이에요.</p></li><li><strong>내 속도로 미끄러지는 스케이트파</strong><p>기록이나 코스 길이보다 발밑이 부드럽게 이어지는 순간이 좋아요. 한 바퀴를 급하게 돌기보다는 적당한 속도를 찾고, 몸이 편해질 때까지 그 리듬을 유지하는 편이에요.</p></li><li><strong>웃음부터 터지는 눈썰매파</strong><p>오늘 얼마나 늘었는지보다 같이 간 사람이 얼마나 웃었는지가 중요해요. 길게 배워야 하는 종목보다 처음 만난 친구도 금방 낄 수 있고, 내려온 뒤 누구나 할 얘기가 생기는 코스를 좋아해요.</p></li></ul></details>
 </section>
 <section id="quiz" class="panel content" hidden>
 <div class="quiz-top"><p id="scene" class="eyebrow"></p><p id="step" class="eyebrow"></p></div><progress id="progress" max="8" value="1" aria-label="질문 진행도"></progress>
@@ -35,6 +40,8 @@
 <textarea id="share-text" aria-label="복사할 결과" readonly hidden></textarea>
 <button id="restart" class="quiet">다시 해보기</button><a href="/test/">다른 테스트 보기 →</a>
 </section>
+<div class="so-tools" hidden></div>
+<aside class="so-related" aria-label="추천 테스트"><h2>이어서 해볼 테스트</h2><a href="/test/baseball-fan-style/"><img src="/test/baseball-fan-style/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>야구 응원 스타일 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/dance-style/"><img src="/test/dance-style/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>춤 성향 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/running-style/"><img src="/test/running-style/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>러닝 성향 테스트</span><b aria-hidden="true">↗</b></a></aside>
 <div class="ad-container ad-bottom" aria-label="하단 광고"><ins class="adsbygoogle" style="display:block; min-height: 90px;" data-ad-client="ca-pub-6532882266109488" data-ad-slot="6135096954" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
 <div class="coupang-ad" aria-label="쿠팡 파트너스 광고">
 <script src="https://ads-partners.coupang.com/g.js"></script>

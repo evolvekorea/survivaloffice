@@ -254,27 +254,27 @@ function showResult() {
   // 남자 결과 이미지 매핑
   const maleImgs = {
     egen: {
-      mid:  "https://www.survivaloffice.com/images/egennam2.png", // 에겐 50초과~70이하
-      high: "https://www.survivaloffice.com/images/egennam1.png"  // 에겐 70초과~100이하
+      mid:  "https://survivaloffice.com/images/egennam2.png", // 에겐 50초과~70이하
+      high: "https://survivaloffice.com/images/egennam1.png"  // 에겐 70초과~100이하
     },
     teto: {
-      mid:  "https://www.survivaloffice.com/images/tetonam2.png", // 테토 50초과~70이하
-      high: "https://www.survivaloffice.com/images/tetonam1.png"  // 테토 70초과~100이하
+      mid:  "https://survivaloffice.com/images/tetonam2.png", // 테토 50초과~70이하
+      high: "https://survivaloffice.com/images/tetonam1.png"  // 테토 70초과~100이하
     },
-    tie: "https://www.survivaloffice.com/images/egentetonam.png"   // 50:50
+    tie: "https://survivaloffice.com/images/egentetonam.png"   // 50:50
   };
 
   // 여자 결과 이미지 매핑 (요청: nam → yeo 버전으로 개별 지정)
   const femaleImgs = {
     egen: {
-      mid:  "https://www.survivaloffice.com/images/egenyeo2.png", // 에겐 50초과~70이하
-      high: "https://www.survivaloffice.com/images/egenyeo1.png"  // 에겐 70초과~100이하
+      mid:  "https://survivaloffice.com/images/egenyeo2.png", // 에겐 50초과~70이하
+      high: "https://survivaloffice.com/images/egenyeo1.png"  // 에겐 70초과~100이하
     },
     teto: {
-      mid:  "https://www.survivaloffice.com/images/tetoyeo2.png", // 테토 50초과~70이하
-      high: "https://www.survivaloffice.com/images/tetoyeo1.png"  // 테토 70초과~100이하
+      mid:  "https://survivaloffice.com/images/tetoyeo2.png", // 테토 50초과~70이하
+      high: "https://survivaloffice.com/images/tetoyeo1.png"  // 테토 70초과~100이하
     },
-    tie: "https://www.survivaloffice.com/images/egentetoyeo.png"   // 50:50
+    tie: "https://survivaloffice.com/images/egentetoyeo.png"   // 50:50
   };
 
   // 1) 우세 판단 + 우세 점수의 구간 도출
@@ -346,7 +346,7 @@ function shareKakao(imageUrl) {
   // 결과 이미지가 없으면 기본 이미지로
   const finalImage = imageUrl && imageUrl.length > 0
     ? imageUrl
-    : "https://www.survivaloffice.com/images/egenteto.png";
+    : "https://survivaloffice.com/images/egenteto.png";
 
   Kakao.Link.sendDefault({
     objectType: "feed",
@@ -355,16 +355,16 @@ function shareKakao(imageUrl) {
       description: "나는 에겐 vs 테토 어떤 사람일까?",
       imageUrl: finalImage, // ✅ 최종 결과 이미지로!
       link: {
-        mobileWebUrl: "https://www.survivaloffice.com/test/egenteto",
-        webUrl: "https://www.survivaloffice.com/test/egenteto"
+        mobileWebUrl: "https://survivaloffice.com/test/egenteto/",
+        webUrl: "https://survivaloffice.com/test/egenteto/"
       }
     },
     buttons: [
       {
         title: "테스트 하러 가기",
         link: {
-          mobileWebUrl: "https://www.survivaloffice.com/test/egenteto",
-          webUrl: "https://www.survivaloffice.com/test/egenteto"
+          mobileWebUrl: "https://survivaloffice.com/test/egenteto/",
+          webUrl: "https://survivaloffice.com/test/egenteto/"
         }
       }
     ]

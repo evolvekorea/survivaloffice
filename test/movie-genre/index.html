@@ -9,7 +9,10 @@
 <!-- Google Adsense 코드 --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6532882266109488" crossorigin="anonymous"></script><meta name="google-adsense-account" content="ca-pub-6532882266109488">
 <!-- Google Analytics 코드 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-83W9F71F10"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-83W9F71F10');</script><meta property="og:image" content="https://survivaloffice.com/test/movie-genre/cover.webp"><meta property="og:image:alt" content="작은 극장의 스크린에서 비 내리는 정류장과 웃는 친구들, 환상 속 풍경이 펼쳐지는 모습"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="800"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="style.css">
 <script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.4/kakao.min.js" integrity="sha384-BGX7Wb16GmRFagri4bLJV2DgipVZaU2AI812GZtHtHzzDQJnfHasDXN5houxv45w" crossorigin="anonymous"></script>
-<script type="module" src="quiz.mjs"></script>
+<script type="module" src="quiz.mjs?discovery=1"></script>
+<link rel="icon" type="image/png" href="/site-icon.png">
+<link rel="stylesheet" href="/test/discovery.css">
+<script defer src="/test/discovery.js"></script>
 </head><body>
 <nav aria-label="사이트 메뉴"><a href="/">서바이벌 오피스</a><a href="/test/" aria-current="true">테스트</a><a href="/rest/">미니게임</a></nav>
 <main>
@@ -18,8 +21,10 @@
 <img class="cover" src="cover.webp" width="1200" height="800" fetchpriority="high" alt="작은 극장의 스크린에서 비 내리는 정류장과 웃는 친구들, 환상 속 풍경이 펼쳐지는 모습">
 <div class="content">
 <h1>영화 장르 <em>취향 테스트</em></h1>
+<p class="so-first">자정에 텅 빈 정류장에 버스가 멈춘다. 어떤 일이 이어지면 궁금할까?</p>
 <button id="begin" class="primary">내 영화 취향 알아보기 <span aria-hidden="true">↗</span></button>
 <small>8문항 · 약 1분 · 4가지 장르</small></div>
+<details class="so-preview"><summary>결과 유형 4개 미리 보기</summary><ul><li><strong>단서를 놓치지 않는 미스터리파</strong><p>가볍게 지나가는 대사에서 수상한 말 한마디를 골라내요. 정답을 맞히는 것도 좋지만, 평범해 보였던 첫 장면이 마지막에 전혀 다르게 읽히는 순간을 더 좋아해요.</p></li><li><strong>어색함을 즐기는 코미디파</strong><p>아무도 그런 말을 할 줄 몰랐던 순간이나, 두 사람이 같은 말을 완전히 다르게 알아듣는 장면이 오래 남아요. 웃긴 대사를 친구와 주고받는 순간까지가 영화 한 편이에요.</p></li><li><strong>표정이 오래 남는 드라마파</strong><p>어떤 사건이 터졌는지보다 그 일을 겪은 사람이 마지막에 어떤 말을 고르는지가 중요해요. 아무 말 없이 건넨 종이컵 같은 장면을 보고 며칠 뒤에야 그때 인물의 마음을 이해하기도 해요.</p></li><li><strong>새로운 세계를 걷는 판타지파</strong><p>골목 끝의 문이 전혀 다른 세상으로 이어진다면 망설임 없이 따라가요. 그곳의 규칙이 무엇인지, 주민들이 어떻게 사는지 상상하다 보면 엔딩 뒤에도 그 세계에 조금 더 있고 싶어요.</p></li></ul></details>
 </section>
 <section id="quiz" class="panel content" hidden>
 <div class="quiz-top"><p id="scene" class="eyebrow"></p><p id="step" class="eyebrow"></p></div><progress id="progress" max="8" value="1" aria-label="질문 진행도"></progress>
@@ -35,6 +40,8 @@
 <textarea id="share-text" aria-label="복사할 결과" readonly hidden></textarea>
 <button id="restart" class="quiet">다시 해보기</button><a href="/test/">다른 테스트 보기 →</a>
 </section>
+<div class="so-tools" hidden></div>
+<aside class="so-related" aria-label="추천 테스트"><h2>이어서 해볼 테스트</h2><a href="/test/detective-style/"><img src="/test/detective-style/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>추리 성향 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/cosplay-style/"><img src="/test/cosplay-style/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>코스프레 성향 테스트</span><b aria-hidden="true">↗</b></a><a href="/test/playlist-style/"><img src="/test/playlist-style/thumb.webp" loading="lazy" decoding="async" width="58" height="48" alt=""><span>플레이리스트 취향 테스트</span><b aria-hidden="true">↗</b></a></aside>
 <div class="ad-container ad-bottom" aria-label="하단 광고"><ins class="adsbygoogle" style="display:block; min-height: 90px;" data-ad-client="ca-pub-6532882266109488" data-ad-slot="6135096954" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
 <div class="coupang-ad" aria-label="쿠팡 파트너스 광고">
 <script src="https://ads-partners.coupang.com/g.js"></script>

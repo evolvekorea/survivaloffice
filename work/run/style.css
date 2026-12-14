@@ -343,3 +343,14 @@ nav ul li a:hover {
   0% { opacity: 0; transform: translateY(8px); }
   100% { opacity: 1; transform: translateY(0); }
 }
+
+@media (max-width: 383px) {
+  .run-lab .app-shell {width:100%; min-width:0; padding:10px}
+  .run-lab .panel-grid {grid-template-columns: repeat(2, minmax(0, 1fr))}
+  .run-lab input, .run-lab select, .run-lab label {min-width: 0; max-width: 100%}
+  .run-lab .panel-toggles {flex-wrap: wrap}
+  .run-lab .panel-field, .run-lab .panel-field input {font-size: 12px}
+  .run-lab {padding:8px}
+  .run-lab .app-shell > * {max-width:100%;min-width:0}
+  .run-lab .control-panel > * {min-width:0}
+}
