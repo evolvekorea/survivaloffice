@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>산타 선물 배달 게임 · 북극곰의 별빛 우체국 | 서바이벌 오피스</title>
+  <meta name="description" content="북극곰 산타의 썰매에서 별이 뜬 굴뚝으로 선물 12개를 보내세요. 바람과 타이밍을 맞춰 연속 배달 기록을 세우고 친구와 점수를 겨루는 크리스마스 미니게임입니다.">
+  <link rel="canonical" href="https://survivaloffice.com/rest/santa-delivery/">
+  <meta property="og:title" content="산타 선물 배달 게임 · 북극곰의 별빛 우체국">
+  <meta property="og:description" content="바람을 읽고 별이 뜬 굴뚝에 선물을 쏙! 북극곰 산타와 선물 12개를 배달하고 친구와 점수를 겨뤄 보세요.">
+  <meta property="og:url" content="https://survivaloffice.com/rest/santa-delivery/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="서바이벌 오피스">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:image" content="https://survivaloffice.com/rest/santa-delivery/cover.webp">
+  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="북극곰 산타가 빨간 썰매에서 별이 빛나는 굴뚝으로 선물을 던지는 모습">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://survivaloffice.com/rest/santa-delivery/cover.webp">
+  <link rel="icon" href="/site-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    const entry = new URL(location.href);
+    const codes = entry.searchParams.getAll('challenge');
+    const invited = codes.length === 1 && codes[0] === 'friend';
+    if (codes.length && !invited) {
+      entry.searchParams.delete('challenge');
+      history.replaceState(history.state,'',entry);
+    }
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6532882266109488" crossorigin="anonymous"></script>
+  <meta name="google-adsense-account" content="ca-pub-6532882266109488">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-83W9F71F10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-83W9F71F10');
+  </script>
+  <script defer src="game.js"></script>
+</head>
+<body>
+  <nav aria-label="주요 메뉴"><a href="/">서바이벌 오피스</a><a href="/rest/" aria-current="page">미니게임</a><a href="/test/">테스트</a></nav>
+  <main>
+    <h1>산타 선물 배달 게임</h1>
+    <section id="deck" aria-label="별빛 우체국">
+      <div id="welcome">
+        <img class="cover" src="cover.webp" width="1200" height="800" alt="북극곰 산타가 빨간 썰매에서 별이 빛나는 굴뚝으로 선물을 던지는 모습" fetchpriority="high">
+        <div class="paper">
+          <p id="invite" hidden>친구의 도전장이 도착했어요!</p>
+          <div class="eyebrow">북극곰의 별빛 우체국</div>
+          <h2>선물 12개를 배달해요</h2>
+          <p>점선 끝이 <b>별이 뜬 굴뚝</b>에 닿을 때 톡!<br>정중앙에 넣거나 연속으로 성공하면 보너스!</p>
+          <button id="start" class="primary" disabled>썰매 준비 중…</button>
+          <div class="foot">내 최고 기록 <strong id="best">0점</strong></div>
+        </div>
+      </div>
+      <div id="play" hidden>
+        <div class="hud">
+          <span>남은 선물<strong id="left"></strong></span>
+          <span>배달 점수<strong id="score"></strong></span>
+          <span>연속 성공<strong id="streak"></strong></span>
+        </div>
+        <button id="stage" aria-label="게임 화면에서 선물 떨어뜨리기">
+          <canvas width="1080" height="1080" aria-hidden="true"></canvas>
+          <span id="wind"></span>
+          <span id="feedback" aria-live="polite"></span>
+        </button>
+        <div class="controls">
+          <p id="hint">점선 끝을 별이 뜬 굴뚝에 맞추세요</p>
+          <button id="drop" class="primary">선물 떨어뜨리기</button>
+        </div>
+      </div>
+      <div id="finish" class="paper" hidden>
+        <img src="sled.webp" width="135" height="90" alt="">
+        <p id="badge" class="eyebrow"></p>
+        <h2 tabindex="-1" id="points"></h2>
+        <p id="record"></p>
+        <div class="summary"><span>배달 성공<b id="hits"></b></span><span>정중앙<b id="perfect"></b></span><span>최다 연속<b id="chain"></b></span></div>
+        <p id="advice"></p>
+        <button class="primary" id="restart">한 번 더 배달하기</button>
+        <button id="share">친구에게 도전장 보내기</button>
+        <button id="copy">점수와 도전 링크 복사</button>
+        <p id="notice" role="status"></p>
+        <textarea id="manual" aria-label="복사할 도전장" readonly hidden></textarea>
+      </div>
+    </section>
+    <aside aria-label="관련 미니게임">
+      <h2>이어서 해볼 게임</h2>
+      <a href="/rest/winter-lights/"><img src="/rest/winter-lights/cover.webp" loading="lazy" alt="">크리스마스 트리 불빛 켜기</a>
+      <a href="/rest/apple-merge/"><img src="/rest/apple-merge/cover.webp" loading="lazy" alt="">사과 바구니 합치기</a>
+      <a href="/rest/travel-stamps/"><img src="/rest/travel-stamps/cover.webp" loading="lazy" alt="">여행 스탬프 네모로직</a>
+    </aside>
+    <div class="ad-container"><ins class="adsbygoogle" style="display:block;min-height:90px" data-ad-client="ca-pub-6532882266109488" data-ad-slot="6135096954" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+    <script>try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (error) { console.warn('AdSense initialization deferred.',error); }</script>
+  </main>
+  <footer>© Survival Office</footer>
+</body>
+</html>
