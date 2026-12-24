@@ -22,6 +22,9 @@ export function trackRounds(contentId, selectors) {
     if (phase !== 'ready' && !(phase === 'finished' && !hasCountdown)) return;
     phase = 'playing';
     window.gtag?.('event', 'game_start', {content_id: contentId, source: 'page'});
+    if (document.referrer && Date.now() < Date.parse("2027-01-02T00:00:00+09:00")) {
+      import('/home-cards.mjs').then(m => m.trackHomeStart()).catch(() => {});
+    }
   }
 
   const observer = new MutationObserver(update);

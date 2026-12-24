@@ -84,6 +84,9 @@ function start() {
   stats();
   next();
   track('game_start', {source: invited ? 'challenge' : 'page'});
+  if (!invited && document.referrer && Date.now() < Date.parse("2027-01-02T00:00:00+09:00")) {
+    import('/home-cards.mjs').then(m => m.trackHomeStart()).catch(() => {});
+  }
   last = performance.now();
   requestAnimationFrame(frame);
 }

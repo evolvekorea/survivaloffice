@@ -93,6 +93,9 @@ function start() {
   render();
   (compactScreen.matches ? ui.slackButton : ui.toggleButton).focus({ preventScroll: true });
   track(replay ? 'game_restart' : 'game_start');
+  if (!replay && document.referrer && Date.now() < Date.parse("2027-01-02T00:00:00+09:00")) {
+    import('/home-cards.mjs').then(m => m.trackHomeStart()).catch(() => {});
+  }
   announce('출근했습니다. 딴짓 버튼으로 시작하세요.');
   tone(480);
 }

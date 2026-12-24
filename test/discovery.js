@@ -102,6 +102,9 @@
         status.replaceChildren();
         if (first) first.hidden = true;
         track(game ? 'game_start' : 'test_start', {source:friend || invite === 'friend' ? 'challenge' : 'page'});
+        if (!invite && document.referrer && Date.now() < Date.parse("2027-01-02T00:00:00+09:00")) {
+          import('/home-cards.mjs').then(m => m.trackHomeStart()).catch(() => {});
+        }
         check();
       });
     }
