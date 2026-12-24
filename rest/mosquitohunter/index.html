@@ -111,6 +111,10 @@
         </div>
 
     <!-- 게임 스크립트 -->
+    <script type="module">
+        import { trackRounds } from '../round-events.js';
+        trackRounds('mosquitohunter', { game_start: '#countdown-container', game_complete: '#result-popup' });
+    </script>
     <script type="module" src="script.js"></script>
     <script>
         document.addEventListener('contextmenu', (event) => {
