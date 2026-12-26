@@ -1,0 +1,18 @@
+.so-topics, .so-topics * {box-sizing:border-box}
+div.so-topics {display:flex;gap:7px;flex-wrap:wrap;margin:16px 0 20px;width:100%;align-items:center}
+.so-topics a.so-topic {display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:9px 14px;min-height:44px;background:#fff;color:#1a3933;border:1px solid #d8e3de;border-radius:15px;font:700 15px/1.35 system-ui,sans-serif;text-decoration:none;letter-spacing:-.04em;margin:0;white-space:nowrap}
+.so-topics a.so-topic::before {content:'';display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--dot)}
+.so-topics a.so-topic:is(:hover,[aria-current]) {background:#173d34;color:white;border-color:#173d34}
+.so-topics a.so-topic:focus-visible,.so-linkbox a:focus-visible {outline:3px solid #06746c;outline-offset:2px}
+@media(max-width:690px){div.so-topics {display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.so-topics a.so-topic {font-size:clamp(12px,3.7vw,15px);padding:9px 3px;gap:5px}}
+.so-linkbox {box-sizing:border-box;width:min(100% - 24px,536px);margin:16px auto;border-radius:18px;border:1px solid #d6e4df;padding:17px;background:#fff;color:#1e372f;text-align:left;word-break:keep-all;font:15px/1.65 system-ui,sans-serif;letter-spacing:-.025em}
+.so-linkbox summary {cursor:pointer;font-size:16px;font-weight:750;color:#164c41;min-height:28px}
+.so-linkbox p {font:inherit;color:inherit;text-align:left;margin:10px 0}
+.so-linkbox a,.so-related a.so-series {color:#13604d;text-decoration:none;display:flex;align-items:center;justify-content:space-between;font:700 15px/1.45 system-ui,sans-serif;min-height:44px;border-top:1px solid #dfe9e4;padding:10px 0}
+.so-linkbox a::after,.so-related a.so-series::after {content:'↗';margin-left:6px}
+.so-linkbox a:hover,.so-related a.so-series:hover {text-decoration:underline}
+.so-linkbox h2 {font:750 17px/1.5 system-ui,sans-serif;color:#18392f;text-align:left;margin:0 0 8px}
+.so-linkbox a[data-fresh],.so-related a[data-fresh] {font:700 15px/1.5 system-ui,sans-serif;color:#194a3d;text-align:left;letter-spacing:-.04em;word-break:keep-all}
+.so-related a[data-fresh] {min-height:48px}
+.so-related a[data-fresh]::before {content:'NEW';font:bold 10px/1.6 system-ui;background:#ffdf91;color:#463518;padding:2px 6px;border-radius:6px;letter-spacing:.03em}
+body.so-answering .so-linkbox,body.game-focus .so-linkbox,main:has(#game:not([hidden]),#play:not([hidden])) .so-linkbox {display:none}

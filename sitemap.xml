@@ -3,7 +3,7 @@
    <!-- 메인 페이지 -->
    <url>
        <loc>https://survivaloffice.com/</loc>
-       <lastmod>2026-12-25</lastmod>
+       <lastmod>2026-12-26</lastmod>
        <changefreq>daily</changefreq>
        <priority>1.0</priority>
    </url>
@@ -24,7 +24,7 @@
 
    <url>
        <loc>https://survivaloffice.com/rest/winter-lights/</loc>
-       <lastmod>2026-11-18</lastmod>
+       <lastmod>2026-12-26</lastmod>
        <changefreq>monthly</changefreq>
        <priority>0.7</priority>
    </url>
@@ -98,7 +98,7 @@
     </url>
     <url>
         <loc>https://survivaloffice.com/rest/spot-difference/</loc>
-        <lastmod>2026-12-14</lastmod>
+        <lastmod>2026-12-26</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -106,9 +106,25 @@
       <!-- TEST + 하위 페이지 -->
    <url>
        <loc>https://survivaloffice.com/test/</loc>
-       <lastmod>2026-12-25</lastmod>
+       <lastmod>2026-12-26</lastmod>
        <changefreq>weekly</changefreq>
        <priority>0.5</priority>
+   </url>
+   <url>
+       <loc>https://survivaloffice.com/test/topics/love/</loc>
+       <lastmod>2026-12-26</lastmod>
+   </url>
+   <url>
+       <loc>https://survivaloffice.com/test/topics/personality/</loc>
+       <lastmod>2026-12-26</lastmod>
+   </url>
+   <url>
+       <loc>https://survivaloffice.com/test/topics/office/</loc>
+       <lastmod>2026-12-26</lastmod>
+   </url>
+   <url>
+       <loc>https://survivaloffice.com/test/topics/brain/</loc>
+       <lastmod>2026-12-26</lastmod>
    </url>
    <url>
        <loc>https://survivaloffice.com/test/love-style/</loc>
@@ -124,7 +140,7 @@
    </url>
    <url>
        <loc>https://survivaloffice.com/test/soccer-position/</loc>
-       <lastmod>2026-12-16</lastmod>
+       <lastmod>2026-12-26</lastmod>
        <changefreq>monthly</changefreq>
        <priority>0.7</priority>
    </url>
@@ -148,7 +164,7 @@
    </url>
    <url>
        <loc>https://survivaloffice.com/test/winter-sports-style/</loc>
-       <lastmod>2026-12-14</lastmod>
+       <lastmod>2026-12-26</lastmod>
        <changefreq>monthly</changefreq>
        <priority>0.7</priority>
    </url>
@@ -161,56 +177,56 @@
 
    <url>
        <loc>https://survivaloffice.com/test/christmas-market-style/</loc>
-       <lastmod>2026-12-14</lastmod>
+       <lastmod>2026-12-26</lastmod>
        <changefreq>monthly</changefreq>
        <priority>0.7</priority>
    </url>
 
    <url>
        <loc>https://survivaloffice.com/test/running-style/</loc>
-       <lastmod>2026-12-14</lastmod>
+       <lastmod>2026-12-26</lastmod>
        <changefreq>monthly</changefreq>
        <priority>0.7</priority>
    </url>
 
    <url>
        <loc>https://survivaloffice.com/test/reading-style/</loc>
-       <lastmod>2026-12-14</lastmod>
+       <lastmod>2026-12-26</lastmod>
        <changefreq>monthly</changefreq>
        <priority>0.7</priority>
    </url>
 
    <url>
        <loc>https://survivaloffice.com/test/houseplant-style/</loc>
-       <lastmod>2026-12-14</lastmod>
+       <lastmod>2026-12-26</lastmod>
        <changefreq>monthly</changefreq>
        <priority>0.7</priority>
    </url>
 
    <url>
        <loc>https://survivaloffice.com/test/detective-style/</loc>
-       <lastmod>2026-12-14</lastmod>
+       <lastmod>2026-12-26</lastmod>
        <changefreq>monthly</changefreq>
        <priority>0.7</priority>
    </url>
 
    <url>
        <loc>https://survivaloffice.com/test/baseball-fan-style/</loc>
-       <lastmod>2026-12-14</lastmod>
+       <lastmod>2026-12-26</lastmod>
        <changefreq>monthly</changefreq>
        <priority>0.7</priority>
    </url>
 
    <url>
        <loc>https://survivaloffice.com/test/character-personality/</loc>
-       <lastmod>2026-12-14</lastmod>
+       <lastmod>2026-12-26</lastmod>
        <changefreq>monthly</changefreq>
        <priority>0.7</priority>
    </url>
 
    <url>
        <loc>https://survivaloffice.com/test/playlist-style/</loc>
-       <lastmod>2026-12-14</lastmod>
+       <lastmod>2026-12-26</lastmod>
        <changefreq>monthly</changefreq>
        <priority>0.7</priority>
    </url>
@@ -288,13 +304,13 @@
    </url>      
        <url>
        <loc>https://survivaloffice.com/test/jumggon/</loc>
-       <lastmod>2026-12-14</lastmod>
+       <lastmod>2026-12-26</lastmod>
        <changefreq>monthly</changefreq>
        <priority>0.5</priority>
    </url>  
        <url>
        <loc>https://survivaloffice.com/test/poorrich/</loc>
-       <lastmod>2026-12-14</lastmod>
+       <lastmod>2026-12-26</lastmod>
        <changefreq>monthly</changefreq>
        <priority>0.5</priority>
    </url>    
@@ -318,7 +334,7 @@
    </url>
        <url>
        <loc>https://survivaloffice.com/test/hsp/</loc>
-       <lastmod>2026-12-14</lastmod>
+       <lastmod>2026-12-26</lastmod>
        <changefreq>monthly</changefreq>
        <priority>0.5</priority>
    </url>  
@@ -330,13 +346,13 @@
    </url>  
        <url>
        <loc>https://survivaloffice.com/test/mi/</loc>
-       <lastmod>2026-12-14</lastmod>
+       <lastmod>2026-12-26</lastmod>
        <changefreq>monthly</changefreq>
        <priority>0.5</priority>
    </url>     
         <url>
        <loc>https://survivaloffice.com/test/candy/</loc>
-       <lastmod>2026-12-14</lastmod>
+       <lastmod>2026-12-26</lastmod>
        <changefreq>monthly</changefreq>
        <priority>0.5</priority>
    </url>  
@@ -418,7 +434,7 @@
    </url>
    <url>
        <loc>https://survivaloffice.com/rest/office-slacking/</loc>
-       <lastmod>2026-10-15</lastmod>
+       <lastmod>2026-12-26</lastmod>
        <changefreq>monthly</changefreq>
        <priority>0.7</priority>
    </url>
@@ -460,13 +476,13 @@
    </url>
    <url>
        <loc>https://survivaloffice.com/work/exam-cheer/</loc>
-       <lastmod>2026-11-10</lastmod>
+       <lastmod>2026-12-26</lastmod>
        <changefreq>monthly</changefreq>
        <priority>0.7</priority>
    </url>
    <url>
        <loc>https://survivaloffice.com/rest/apple-merge/</loc>
-       <lastmod>2026-11-14</lastmod>
+       <lastmod>2026-12-26</lastmod>
        <changefreq>monthly</changefreq>
        <priority>0.6</priority>
    </url>
